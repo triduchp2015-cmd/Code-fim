@@ -1,0 +1,22 @@
+name: Dung video
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - run: |
+          sudo apt-get update
+          sudo apt-get install -y build-essential python3-dev pkg-config libcairo2-dev libpango1.0-dev ffmpeg fonts-noto-core
+          pip install manim
+      - run: manim -qm video.py VideoCuaToi
+      - uses: actions/upload-artifact@v7
+        with:
+          name: video
+          path: media/videos/video/720p30/VideoCuaToi.mp4
