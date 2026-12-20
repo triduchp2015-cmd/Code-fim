@@ -1,0 +1,111 @@
+# scene | music mood | sound effects (name@start or name@start-end) | English narration | Vietnamese subtitle
+# [Episode label | title] starts an episode.
+[Episode 1 | The Last Green Valley]
+1 | desolate | wind@0-10 rumble@3 | Sixty-six million years ago, the rain stopped. And the world began to starve. | Sáu mươi sáu triệu năm trước, mưa ngừng rơi. Và thế giới bắt đầu chết đói.
+2 | desolate | wind@0-10 thud@3 thud@6.4 | Rivers became roads of dust. Every road led to the same question: where is the food? | Sông hóa thành những con đường bụi. Mọi con đường đều dẫn tới một câu hỏi: thức ăn ở đâu?
+3 | wonder | wind@0-10 snort@6 steps@0-7 | Thorn, the old Triceratops, has led her herd for forty days without a full meal. | Thorn, con Triceratops già, đã dẫn đàn đi suốt bốn mươi ngày không một bữa no.
+4 | wonder | birds@3.5-10 | Then, beyond the last ridge, she sees it. Green. The last green valley. | Rồi, sau rặng núi cuối cùng, nó nhìn thấy. Màu xanh. Thung lũng xanh cuối cùng.
+5 | wonder | run@0-5 crunch@6-10 snort@5.4 | Ferns. Cycads. Sweet red berries. To a starving herd, this is paradise. | Dương xỉ. Tuế. Quả mọng đỏ ngọt lịm. Với một đàn đói lả, đây là thiên đường.
+6 | tension | crunch@0-1.6 rustle@3-10 | But paradise already has guests. | Nhưng thiên đường đã có khách.
+7 | tension | rustle@0-4 swish@5.6 impact@6 snort@8 | Boulder, the Ankylosaurus. He does not share, and he does not move. | Boulder, con Ankylosaurus. Nó không chia sẻ, và cũng không nhường bước.
+8 | wonder | splash@0-10 call@4 call@8.4 | From the lake comes Reed, with two hundred hungry Edmontosaurus behind her. | Từ phía hồ, Reed tiến đến, theo sau là hai trăm con Edmontosaurus đói khát.
+9 | tension | thud@2.2 hiss@4.5 hiss@7 | And from the rocks, Flint. The smallest of them all, and the angriest. | Và từ vách đá, Flint. Nhỏ nhất trong tất cả, và cũng nóng nảy nhất.
+10 | tension | growl@1 snort@4 call@7 | Four kinds of plant-eater. One valley. Not enough leaves for even half of them. | Bốn loài ăn cỏ. Một thung lũng. Lá cây không đủ cho dù chỉ một nửa.
+11 | battle | impact@1.4 snort@2.8 call@4.6 swish@6.6 impact@7 | Hunger has no manners. Neighbors become enemies over a single bush. | Cơn đói không biết phép lịch sự. Hàng xóm hóa kẻ thù chỉ vì một bụi cây.
+12 | tension | thud@0.6 thud@2 heart@6-9 growl@7.4 | But none of them has noticed who was living here first. | Nhưng không ai nhận ra kẻ nào đã sống ở đây từ trước.
+[Episode 2 | Leaves in the Jaws]
+13 | tension | thud@1.2 thud@3 thud@4.8 breath@6.5 | Vexa. Tyrannosaurus rex. Seven tons of patience. | Vexa. Khủng long bạo chúa. Bảy tấn kiên nhẫn.
+14 | tension | insects@0-10 heart@1-9 | Every animal here knows that shape. They wait for the charge. | Mọi con vật ở đây đều biết hình dáng ấy. Chúng chờ đòn tấn công.
+15 | tension | rustle@3-4.5 crack@5.5 rustle@5-8 | But the charge never comes. Instead, she takes... ferns? | Nhưng đòn tấn công không đến. Thay vào đó, nó ngoạm... dương xỉ?
+16 | mystery | heart@0-10 | Reed has seen many hunters. She has never seen one take leaves. | Reed đã thấy nhiều kẻ săn mồi. Nhưng chưa từng thấy kẻ nào lấy lá cây.
+17 | mystery | steps@0-10 rustle@0-10 | Then a second one. Another mouthful. Another bush, gone. | Rồi con thứ hai. Thêm một miệng đầy. Thêm một bụi cây biến mất.
+18 | tension | impact@0 impact@2.5 impact@5 impact@7.5 | Four hungry minds reach the same terrible answer: the monsters are eating our food. | Bốn kẻ đói cùng đi đến một kết luận khủng khiếp: lũ quái vật đang ăn thức ăn của chúng ta.
+19 | tender | insects@0-10 rustle@4-6 | They are wrong. No Tyrannosaurus has ever wanted a salad. | Chúng đã nhầm. Chưa con Tyrannosaurus nào từng thèm rau.
+20 | tender | insects@0-10 breath@3 | The leaves are not a meal. They are a blanket. | Những chiếc lá không phải bữa ăn. Chúng là tấm chăn.
+21 | tender | insects@0-10 growl@5 | The parents have barely eaten in days. They will not hunt far from their eggs. | Bố mẹ gần như nhịn đói nhiều ngày. Chúng không chịu đi săn xa ổ trứng.
+22 | epic | run@0-4 snort@5 scrape@6 scrape@7.5 | In the valley, Thorn draws a line. No more leaves will leave this place. | Trong thung lũng, Thorn vạch một lằn ranh. Không chiếc lá nào được rời khỏi nơi này nữa.
+23 | tension | thud@1 thud@3 thud@5 growl@6 snort@8 | Vexa came for bedding. She finds a wall of horns. | Vexa đến lấy lá lót ổ. Nó gặp một bức tường sừng.
+24 | tension | heart@0-6 thud@7 impact@9.3 | She turns away tonight. But she will remember every face. | Đêm nay nó quay đi. Nhưng nó sẽ nhớ từng khuôn mặt.
+[Episode 3 | The Red Mouth]
+25 | desolate | rumble@0 boom@2.5 screech@3 screech@5 | That night, the mountain wakes. | Đêm ấy, ngọn núi thức giấc.
+26 | battle | quake@0-10 growl@1 crack@2 impact@4 rocks@5 roar@6.5 | The earth throws the hunters from their own nest. | Mặt đất hất văng những kẻ săn mồi khỏi chính tổ của mình.
+27 | sad | quake@0-5 rocks@1 impact@3 eggcrack@3.1 | Two eggs are lost in a heartbeat. The third rolls away into the dark. | Hai quả trứng mất trong chớp mắt. Quả thứ ba lăn vào bóng tối.
+28 | tender | insects@0-10 eggcrack@1.5 eggcrack@2.6 eggcrack@4 chirp@6 chirp@8 | And there, alone, far from its mother, a small life begins. Ember. | Và ở đó, một mình, xa mẹ, một sinh linh bé nhỏ ra đời. Ember.
+29 | mystery | birds@0-10 steps@0-8 | At dawn, Reed follows a sweet smell to the forest edge. Berries. | Bình minh, Reed lần theo mùi thơm ngọt đến bìa rừng. Quả mọng.
+30 | mystery | crunch@0-10 | She eats fast, the way the hungry always do. | Nó ăn vội vã, như mọi kẻ đói vẫn thế.
+31 | mystery | crunch@0-4 wind@0-10 | She does not know what lies beside her. She does not even look. | Nó không biết thứ gì nằm cạnh mình. Nó thậm chí không nhìn.
+32 | sad | wind@0-10 thud@1 thud@3 breath@6 | A mother comes home. | Một người mẹ trở về nhà.
+33 | silence | heart@0-10 | Broken eggs. A stranger. A mouth dripping red. | Trứng vỡ. Một kẻ lạ. Một cái miệng nhỏ giọt đỏ.
+34 | silence | heart@0-5 drip@6.9 | It is only fruit. But grief does not stop to taste it. | Đó chỉ là trái cây. Nhưng nỗi đau không dừng lại để nếm thử.
+35 | battle | roar@0.8 call@5.4 run@4.6-10 | In Vexa's mind, the leaf-eaters have become egg-eaters. | Trong tâm trí Vexa, kẻ ăn lá đã thành kẻ ăn trứng.
+36 | tension | roar@0.6 roar@1.2 chirp@7 chirp@8.2 | Two sides. Two mistakes about food. One war. | Hai phe. Hai lần hiểu nhầm về thức ăn. Một cuộc chiến.
+[Episode 4 | Night of Teeth]
+37 | desolate | insects@0-10 call@6 | Four herds share one lake. They still refuse to share one side. | Bốn đàn chung một hồ nước. Nhưng vẫn không chịu chung một phe.
+38 | tension | insects@0-10 crack@5 heart@5-10 | The hunters are no longer hunting for hunger alone. | Những kẻ săn mồi không còn săn chỉ vì đói.
+39 | tension | breath@1.5 call@5 call@7.4 | Reed smells them first. She gives the only weapon she has: a warning. | Reed đánh hơi thấy trước tiên. Nó tung ra vũ khí duy nhất mình có: lời cảnh báo.
+40 | battle | roar@0.5 run@0-10 splash@0-10 | The others hear her. And not one of them comes. | Những con khác đều nghe thấy. Và không một con nào đến.
+41 | battle | run@0-10 growl@3 call@6 | Vexa passes the young. She passes the weak. She wants the red mouth. | Vexa bỏ qua con non. Bỏ qua kẻ yếu. Nó chỉ muốn cái miệng đỏ kia.
+42 | battle | run@0-3.5 snap@4.1 thud@5 growl@6 | One step slower, and the story of Reed would end here. | Chậm một bước thôi, câu chuyện của Reed đã kết thúc ở đây.
+43 | battle | run@0-2.5 impact@2.5 growl@3.4 swish@4.9 impact@6 | Flint fights alone. Courage, it turns out, weighs very little. | Flint chiến đấu một mình. Hóa ra lòng dũng cảm chẳng nặng bao nhiêu.
+44 | battle | growl@0.5 scrape@3 scrape@5 scrape@7 growl@6 | Boulder trusts his armor. But armor has an underside. | Boulder tin vào bộ giáp. Nhưng bộ giáp nào cũng có mặt dưới.
+45 | battle | swish@3.5 impact@4 rocks@4.1 roar@5 | One swing buys him one breath. No more than that. | Một cú quất cho nó thêm một hơi thở. Không hơn.
+46 | battle | snort@1 growl@3 call@5 snort@7 | Thorn saves her own. Beyond her circle, the others scream. | Thorn cứu đàn mình. Ngoài vòng tròn ấy, những con khác gào thét.
+47 | sad | wind@0-10 call@7 | By morning, the hunters are gone. So is half the food, crushed under fleeing feet. | Đến sáng, kẻ săn mồi đã đi. Một nửa thức ăn cũng mất, nát dưới những bước chân tháo chạy.
+48 | sad | wind@0-10 | Four herds were strong. Four herds were separate. Only one of those things mattered. | Bốn đàn đều mạnh. Bốn đàn đều tách rời. Chỉ một trong hai điều đó là quan trọng.
+[Episode 5 | Four Herds, One Wall]
+49 | tension | snort@1 hiss@3 call@5 growl@7 | One patch of ferns remains untouched. Everyone wants it. | Còn một vạt dương xỉ nguyên vẹn. Con nào cũng muốn nó.
+50 | battle | run@0-4 impact@4 boom@4 rocks@4.3 | The hunters do not need to attack today. The herds are doing it for them. | Hôm nay kẻ săn mồi chẳng cần tấn công. Các đàn đang tự làm thay chúng.
+51 | tension | wind@0-10 growl@5 | From the ridge, Vexa watches her enemies break each other. | Từ trên sườn núi, Vexa nhìn kẻ thù tự hủy hoại nhau.
+52 | silence | run@0-2.5 impact@2.5 crack@3.2 impact@5.4 rustle@5.4-7 | Then Thorn misses. And the tree behind Boulder falls. | Rồi Thorn húc trượt. Và cái cây phía sau Boulder đổ xuống.
+53 | tender | crunch@4-10 rustle@3-6 | Reed takes the high leaves. Boulder wants only what grows low. | Reed ăn lá trên cao. Boulder chỉ cần những gì mọc thấp.
+54 | tender | crunch@0-10 birds@0-10 | Flint takes the seeds. Thorn takes the stems. Nobody is fighting. | Flint ăn hạt. Thorn ăn thân cây. Không ai đánh nhau.
+55 | wonder | crunch@0-10 birds@0-10 | They were never hungry for the same thing. They had only believed they were. | Chúng chưa bao giờ thèm cùng một thứ. Chúng chỉ tưởng là vậy.
+56 | tender | birds@0-10 chirp@6.5 chirp@8 | At the edge of the feast, a calf meets something small, soft, and strange. | Bên rìa bữa tiệc, một con non gặp thứ gì đó nhỏ bé, mềm mại và kỳ lạ.
+57 | tender | birds@0-10 drip@1.4 chirp@4.7 snap@8 chirp@9 | Ember tries the berry. Ember does not like the berry. | Ember nếm quả mọng. Ember không thích quả mọng.
+58 | epic | call@0.7 thud@4.5 thud@8.5 | Reed will listen. Flint will watch. Boulder will hold the path. | Reed sẽ lắng nghe. Flint sẽ canh gác. Boulder sẽ giữ lối đi.
+59 | epic | steps@0-8 snort@8 | And Thorn will stand in front, because somebody must. | Và Thorn sẽ đứng đầu, vì phải có kẻ làm việc đó.
+60 | epic | growl@1.6 roar@2 impact@9 | For the first time, the valley has a wall. | Lần đầu tiên, thung lũng có một bức tường.
+[Episode 6 | The Siege]
+61 | desolate | wind@0-10 insects@0-10 flop@2 flop@5 flop@7 | Three days later, the lake is almost gone. | Ba ngày sau, hồ nước gần như cạn kiệt.
+62 | tension | insects@0-10 breath@2 breath@7 | Vexa has learned. Why charge the wall, when you can own the water? | Vexa đã học được. Sao phải lao vào bức tường, khi có thể chiếm nguồn nước?
+63 | sad | wind@0-10 thud@5.4 | A wall cannot drink. One by one, the herds begin to fade. | Bức tường không thể uống nước. Từng con một, các đàn bắt đầu kiệt sức.
+64 | sad | wind@0-10 steps@1-5 snort@6 | Reed would risk it. Thorn has buried too many who did. | Reed muốn liều. Thorn đã mất quá nhiều kẻ từng liều như thế.
+65 | mystery | insects@0-10 rustle@1-9 | So the smallest goes, when the moon is thin. | Vậy nên kẻ nhỏ nhất ra đi, khi ánh trăng mờ nhạt.
+66 | tension | insects@0-5 drip@1 drip@2 heart@4-10 growl@6 | One mouthful. Two. He should have stopped at one. | Một ngụm. Hai ngụm. Đáng lẽ nó nên dừng ở một.
+67 | battle | roar@0.2 run@0-10 snap@3 snap@6 rustle@0-10 | Run, little stone-head. Run. | Chạy đi, cái đầu đá bé nhỏ. Chạy đi.
+68 | battle | run@0-3.2 impact@3.2 roar@4 rocks@3.4 rocks@6 roar@7.4 | The canyon is narrow. Korr is not. | Hẻm núi thì hẹp. Korr thì không.
+69 | wonder | water@0-10 drip@2 drip@5 | And there, behind the stone, Flint finds what everyone is dying for. | Và ở đó, sau vách đá, Flint tìm thấy thứ mà tất cả đang khát đến chết.
+70 | wonder | water@0-10 birds@0-10 | By sunrise, four herds drink from one secret. | Khi mặt trời mọc, bốn đàn cùng uống chung một bí mật.
+71 | mystery | water@0-10 steps@0-4 | Boulder looks at the walls. Too tight for a giant. A shelter, and perhaps a trap. | Boulder nhìn những vách đá. Quá chật cho kẻ khổng lồ. Một nơi trú ẩn, và có lẽ là một cái bẫy.
+72 | battle | boom@0.3 quake@0-10 screech@2 roar@6.4 | But the mountain has run out of patience. And so has she. | Nhưng ngọn núi đã hết kiên nhẫn. Và Vexa cũng vậy.
+[Episode 7 | The Battle of the Valley]
+73 | tension | wind@0-10 rumble@2 rumble@7 | Ash falls. The light dies. And the valley holds its breath. | Tro bụi rơi. Ánh sáng tắt dần. Và thung lũng nín thở.
+74 | epic | thud@1 thud@2.5 thud@4 thud@5.5 thud@7 growl@8 fire@0-10 | Two against hundreds. Yet nobody here would call that unfair. | Hai chọi hàng trăm. Vậy mà không ai ở đây thấy thế là không công bằng.
+75 | battle | roar@0.4 run@0-10 snort@3.6 roar@7.4 | - | -
+76 | battle | impact@3 crack@5 roar@6 | Thorn loses a horn. She does not lose a step. | Thorn mất một chiếc sừng. Nhưng không lùi một bước.
+77 | battle | call@0.5 run@1-10 growl@5 | Reed's herd cannot bite. But it can take away the sky. | Đàn của Reed không biết cắn. Nhưng chúng có thể che khuất cả bầu trời.
+78 | battle | run@0-10 impact@0.5 impact@1.9 impact@3.3 impact@4.7 impact@6.1 growl@4 roar@7.5 | Last time, Flint came alone. This time, he brought everyone. | Lần trước, Flint đến một mình. Lần này, nó mang theo cả đàn.
+79 | tension | thud@1 thud@3 thud@5 thud@7 breath@6 | Korr steps back toward the rocks. One of those rocks is breathing. | Korr lùi dần về phía những tảng đá. Một trong số đó đang thở.
+80 | battle | swish@2.4 impact@2.8 roar@3 impact@5 boom@5 rocks@5.2 | Boulder has waited all day to move. He moves once. | Boulder đã chờ cả ngày để ra tay. Nó chỉ ra tay một lần.
+81 | battle | growl@0.5 impact@2.4 impact@3.7 roar@4.4 run@4.4-10 | Korr is down. But Vexa still sees only one thing: the red mouth. | Korr đã gục. Nhưng Vexa vẫn chỉ thấy một thứ: cái miệng đỏ.
+82 | tension | thud@1 thud@3 thud@5 thud@7 heart@3-10 | Reed has nowhere left to run. And this time, she would not run anyway. | Reed không còn đường chạy. Và lần này, dù có đường nó cũng không chạy.
+83 | battle | growl@0.5 fire@0-10 snort@6 | Thorn is too far. Flint is too small. Boulder is too slow. | Thorn quá xa. Flint quá nhỏ. Boulder quá chậm.
+84 | silence | heart@0-5 chirp@5.8 | And then... a sound that should not exist. | Và rồi... một âm thanh đáng lẽ không thể tồn tại.
+[Episode 8 | The Truth in the Ferns]
+85 | tender | chirp@1 chirp@3.6 chirp@7 | Small. Grey. Very much alive. | Nhỏ xíu. Xám tro. Và vẫn còn sống.
+86 | tender | breath@3 breath@7 chirp@8 | Vexa knows that voice. She heard it through the shell. | Vexa biết giọng nói ấy. Nó từng nghe qua lớp vỏ trứng.
+87 | tender | breath@5 | The child she came to avenge has been standing behind her enemy. | Đứa con mà nó đến để báo thù đã đứng sau lưng kẻ thù suốt bấy lâu.
+88 | mystery | squash@4.2 | Red. Sweet. Not blood. It was never blood. | Đỏ. Ngọt. Không phải máu. Chưa bao giờ là máu.
+89 | sad | heart@0-6 | The egg-eater was only ever a fruit-eater. | Kẻ ăn trứng hóa ra chỉ là kẻ ăn trái cây.
+90 | tender | rustle@0-4 chirp@6 | And now Thorn sees what the stolen leaves were for. Not a meal. A cradle. | Và giờ Thorn hiểu những chiếc lá bị lấy đi để làm gì. Không phải bữa ăn. Mà là chiếc nôi.
+91 | battle | boom@1 quake@0-10 fire@3-10 | The truth arrives late. The fire arrives right behind it. | Sự thật đến muộn. Ngọn lửa đến ngay phía sau.
+92 | battle | fire@0-10 rocks@1 rocks@5 growl@6 | The canyon is the only way out. And Korr is under the stones that block it. | Hẻm núi là lối thoát duy nhất. Và Korr đang nằm dưới đống đá chặn lối.
+93 | epic | impact@1.6 rocks@1.7 impact@4.8 rocks@4.9 impact@8 rocks@8.1 fire@0-10 snort@3 | Horn, club, and jaw. For one moment, they pull in the same direction. | Sừng, chùy và hàm răng. Trong một khoảnh khắc, tất cả cùng kéo về một hướng.
+94 | epic | rocks@1.2 impact@1.2 run@3-10 call@5 | The wall opens. Nobody stops to ask who eats what. | Bức tường mở ra. Không ai dừng lại hỏi ai ăn gì.
+95 | epic | run@0-10 fire@0-10 call@4 | Plant-eater beside meat-eater. Fire makes strange herds. | Kẻ ăn cỏ bên kẻ ăn thịt. Lửa tạo nên những bầy đàn kỳ lạ.
+96 | sad | steps@0-4 fire@4.4-10 wind@4-10 | Behind them, the last green valley is gone. The thing they fought for feeds no one. | Phía sau, thung lũng xanh cuối cùng đã mất. Thứ chúng tranh giành chẳng nuôi được ai.
+[Finale | Rain]
+97 | wonder | drip@1.2 thunder@2 rain@2.5-10 | And then, after two hundred days, the sky remembers. | Và rồi, sau hai trăm ngày, bầu trời đã nhớ ra.
+98 | wonder | rain@0-10 breath@3 thud@7 thud@8.5 | Tomorrow she will be a hunter again. That is her nature. But not today. | Ngày mai nó lại là kẻ săn mồi. Đó là bản năng. Nhưng không phải hôm nay.
+99 | tender | rain@0-10 chirp@3 drip@4 chirp@9 | Ember still does not like berries. He takes it anyway. | Ember vẫn không thích quả mọng. Nhưng nó vẫn nhận lấy.
+100 | wonder | birds@0-10 | The fiercest war in the valley began with a mouthful of leaves, and a fruit nobody stopped to taste. | Cuộc chiến dữ dội nhất thung lũng bắt đầu từ một miệng lá, và một thứ quả không ai dừng lại để nếm.
