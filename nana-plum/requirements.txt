@@ -1,0 +1,7 @@
+numpy
+opencv-python
+playwright
+edge-tts
+piper-tts
+# tùy chọn, để tach_canh.py --srt ra lời thoại:
+# faster-whisper

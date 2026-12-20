@@ -1,0 +1,34 @@
+{
+ "title": "Nana Plum vs The Asteroid",
+ "scenes": [
+  {"id":"a_hook","tail":0.2,"sfx":[{"type":"roar","at":0,"gain":0.2}],"lines":[
+   {"who":"narrator","en":"An asteroid is about to hit the Earth.","vi":"Một tiểu hành tinh sắp đâm vào Trái Đất."},
+   {"who":"narrator","en":"Nana Plum has one row left to knit.","vi":"Bà Plum còn đúng một hàng len nữa là đan xong."}]},
+  {"id":"a_panic","tail":0.3,"lines":[
+   {"who":"scientist","en":"We have sixty seconds to live!","vi":"Chúng ta chỉ còn sống được sáu mươi giây!"},
+   {"who":"nana","en":"Plenty of time, dear.","vi":"Còn khối thời gian, cưng ạ."}]},
+  {"id":"a_meteor","tail":0.4,"sfx":[{"type":"boom","line":1,"at":0.25,"gain":0.6}],"lines":[
+   {"who":"narrator","en":"She moves her chair for better light.","vi":"Bà dịch ghế sang chỗ sáng hơn."},
+   {"who":"narrator","en":"A meteor lands right where she was.","vi":"Một thiên thạch rơi trúng ngay chỗ bà vừa ngồi."},
+   {"who":"nana","en":"Ooh, that's cosy.","vi":"Ồ, ấm cúng ghê."}]},
+  {"id":"a_rocket","tail":0.4,"sfx":[{"type":"rumble","at":0.9,"gain":0.4}],"lines":[
+   {"who":"narrator","en":"They launch a rocket. It catches her yarn.","vi":"Họ phóng tên lửa. Nó móc phải sợi len của bà."},
+   {"who":"scientist","en":"That was our only rocket!","vi":"Đó là tên lửa duy nhất của chúng ta!"},
+   {"who":"nana","en":"That was my only yarn.","vi":"Đó là cuộn len duy nhất của tôi."}]},
+  {"id":"a_space","tail":0.4,"sfx":[{"type":"rumble","at":0,"gain":0.2}],"lines":[
+   {"who":"narrator","en":"So up she goes. Chair and all.","vi":"Thế là bà bay lên. Cả người lẫn ghế."},
+   {"who":"nana","en":"Oh, I can see my house.","vi":"Ôi, thấy cả nhà mình kìa."}]},
+  {"id":"a_meet","tail":0.4,"sfx":[{"type":"roar","at":0,"gain":0.3}],"lines":[
+   {"who":"narrator","en":"She meets the asteroid. It is furious.","vi":"Bà gặp tiểu hành tinh. Nó đang nổi điên."},
+   {"who":"nana","en":"Poor thing. Not a stitch on you.","vi":"Tội nghiệp. Chẳng có mảnh áo nào trên người."}]},
+  {"id":"a_bounce","tail":0.5,"sfx":[{"type":"boing","line":1,"at":0,"gain":0.5}],"lines":[
+   {"who":"narrator","en":"Nine minutes later, he hits the Earth.","vi":"Chín phút sau, nó đâm vào Trái Đất."},
+   {"who":"narrator","en":"And bounces.","vi":"Và nảy lên."},
+   {"who":"scientist","en":"That is not physics!","vi":"Thế này đâu phải vật lý!"},
+   {"who":"nana","en":"No, dear. It's merino.","vi":"Không, cưng ạ. Là len merino."}]},
+  {"id":"a_loop","tail":0.5,"sfx":[{"type":"boom","line":1,"at":0.2,"gain":0.35}],"lines":[
+   {"who":"narrator","en":"Then he bounces into the moon.","vi":"Rồi nó nảy trúng mặt trăng."},
+   {"who":"narrator","en":"Now the moon is coming.","vi":"Giờ thì mặt trăng đang lao tới."},
+   {"who":"nana","en":"Right. One more row.","vi":"Được rồi. Thêm một hàng nữa."}]}
+ ]
+}

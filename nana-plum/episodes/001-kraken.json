@@ -1,0 +1,32 @@
+{
+ "title": "Nana Plum vs The Kraken",
+ "scenes": [
+  {"id":"hook","tail":0.2,"lines":[
+   {"who":"narrator","en":"A kraken is about to eat this ship.","vi":"Một con kraken sắp nuốt chửng con tàu này."},
+   {"who":"narrator","en":"Nana Plum has one row left to knit.","vi":"Bà Plum còn đúng một hàng len nữa là đan xong."}]},
+  {"id":"panic","tail":0.3,"lines":[
+   {"who":"captain","en":"Kraken! Everybody panic!","vi":"Kraken! Tất cả hoảng loạn đi!"},
+   {"who":"nana","en":"Not now, dear. I'm counting.","vi":"Để lát nữa đi cưng. Bà đang đếm mũi."}]},
+  {"id":"mast","tail":0.5,"lines":[
+   {"who":"narrator","en":"The mast comes down, right on top of her.","vi":"Cột buồm đổ sập xuống, ngay chỗ bà ngồi."},
+   {"who":"nana","en":"Oops. Dropped my yarn.","vi":"Ối. Rơi cuộn len rồi."},
+   {"who":"narrator","en":"It misses by one inch.","vi":"Trượt đúng hai phân rưỡi."}]},
+  {"id":"cannon","tail":0.4,"lines":[
+   {"who":"narrator","en":"The captain fires the cannon. It bounces off her chair.","vi":"Thuyền trưởng nã đại bác. Viên đạn nảy khỏi ghế của bà."},
+   {"who":"captain","en":"That was our only lifeboat!","vi":"Đó là chiếc xuồng cứu sinh duy nhất đấy!"},
+   {"who":"nana","en":"Shh. Forty one. Forty two.","vi":"Suỵt. Bốn mốt. Bốn hai."}]},
+  {"id":"lift","tail":0.4,"lines":[
+   {"who":"narrator","en":"So the kraken grabs her. Chair and all.","vi":"Thế là kraken tóm lấy bà. Cả người lẫn ghế."},
+   {"who":"nana","en":"Ooh. Much better light up here.","vi":"Ồ. Trên này sáng hơn hẳn."}]},
+  {"id":"roar","tail":0.4,"lines":[
+   {"who":"narrator","en":"It roars in her face. She looks a little closer.","vi":"Nó gầm thẳng vào mặt bà. Bà nhìn kỹ hơn một chút."},
+   {"who":"nana","en":"You're shivering, love. Where's your jumper?","vi":"Cháu run cầm cập rồi. Áo len của cháu đâu?"}]},
+  {"id":"jumper","tail":0.6,"lines":[
+   {"who":"narrator","en":"Nine minutes later, the kraken has a jumper. With eight sleeves.","vi":"Chín phút sau, kraken có áo len. Áo tám tay."},
+   {"who":"captain","en":"It's beautiful.","vi":"Đẹp quá đi mất."}]},
+  {"id":"loop","tail":0.5,"lines":[
+   {"who":"nana","en":"There. All done.","vi":"Đó. Xong xuôi."},
+   {"who":"narrator","en":"Then his big brother turns up. He's cold too.","vi":"Rồi anh trai nó xuất hiện. Anh ấy cũng lạnh."},
+   {"who":"nana","en":"Right. One more row.","vi":"Được rồi. Thêm một hàng nữa."}]}
+ ]
+}
