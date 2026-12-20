@@ -265,10 +265,10 @@ class VideoCuaToi(MovingCameraScene):
         self.ket()
 
     def mo_dau(self):
-        nha = trai_linh().scale(.95).shift([-2.6, DAT, 0])
+        nha = trai_linh().scale(.95, about_point=ORIGIN).shift([-2.6, DAT, 0])
         self.add(nen_dem(), nha, self.tuyet_roi())
         c = coc().scale(1.15).move_to([4.2, -.75, 0])
-        td = VGroup(tieu_de("THE EGGNOG", 60, VANG), tieu_de("RIOT", 110, KEM)).arrange(DOWN, buff=.1)
+        td = VGroup(tieu_de("THE EGGNOG", 60, VANG, 5), tieu_de("RIOT", 104, KEM)).arrange(DOWN, buff=.1)
         td.move_to([4.2, 2.35, 0])
         self.den(self.luc(0, .12))
         self.dien(FadeIn(td, shift=DOWN * .3), giay=.5)
@@ -288,7 +288,7 @@ class VideoCuaToi(MovingCameraScene):
                         for _ in range(22)])
         bo = hinh(TUYET, (-7.2, DAT + 1.1), (-7.2, DAT + 2.0), (-2.4, DAT + 1.9), (-1.2, DAT + 1.1))
         bo2 = hinh(TUYET, (7.2, DAT + 1.1), (7.2, DAT + 1.6), (5.2, DAT + 1.5), (4.4, DAT + 1.1))
-        nha = trai_linh().scale(.5).shift([-4.8, DAT + 1.9, 0])
+        nha = trai_linh().scale(.5, about_point=ORIGIN).shift([-4.8, DAT + 1.9, 0])
         quan = VGroup(o(6.2, DAT + 2, .95, .8, GO), hinh(GO_TOI, (5.6, DAT + 2.4), (6.8, DAT + 2.4), (6.2, DAT + 2.95)),
                       o(6.2, DAT + 1.95, .28, .36, VANG))
         toi = o(0, DAT - 1.15, 14.4, 1.7, "#0b1322").set_opacity(.82)
@@ -302,12 +302,12 @@ class VideoCuaToi(MovingCameraScene):
         ve = VGroup(chai().scale(1.4).move_to([-1.2, 0, 0]),
                     Circle(radius=.85, stroke_color=DO, stroke_width=14).move_to([-1.2, 0, 0]),
                     Line([-1.8, .6, 0], [-.6, -.6, 0], color=DO, stroke_width=14))
-        lenh = VGroup(tieu_de("NO", 52, DO), tieu_de("ALCOHOL", 34, NAU)).arrange(DOWN, buff=.12).move_to([.85, 0, 0])
+        lenh = VGroup(tieu_de("NO", 52, DO), tieu_de("ALCOHOL", 34, NAU, 1.9)).arrange(DOWN, buff=.12).move_to([.85, 0, 0])
         bang = VGroup(bang, ve, lenh).move_to([1.6, 1.35, 0])
         self.dien(FadeOut(ngay), FadeIn(bang, scale=1.5), giay=.4)
 
         self.den(self.luc(3) - .1)
-        thuyen = VGroup(nguoi(-1).scale(.5).shift([-.6, .1, 0]), nguoi(-1).scale(.5).shift([.75, .1, 0]),
+        thuyen = VGroup(nguoi(-1).scale(.5, about_point=ORIGIN).shift([-.6, .1, 0]), nguoi(-1).scale(.5, about_point=ORIGIN).shift([.75, .1, 0]),
                         *[VGroup(o(x, .42, .4, .5, GO, .1), o(x, .52, .42, .05, NAU), o(x, .32, .42, .05, NAU))
                           for x in (-.1, .3)],
                         hinh(GO_TOI, (-1.4, .35), (1.4, .35), (1.05, -.15), (-1.05, -.15)))
@@ -334,7 +334,7 @@ class VideoCuaToi(MovingCameraScene):
         gio = chu("4:00 A.M.", 34, VANG).move_to([3.2, -.35, 0])
         khach = [dat(nguoi(1 if x < 0 else -1, "coc", say=True), x, tren).scale(.95, about_point=[x, tren, 0])
                  for x in (-4.6, -2.9, -1.2, 1.0, 2.7, 4.4)]
-        b = ban().scale(.7).shift([-.1, tren, 0])
+        b = ban().scale(.7, about_point=ORIGIN).shift([-.1, tren, 0])
         c = coc().scale(.28).move_to([-.1, tren + 1.05, 0])
         ngay = VGroup(*[chu("z", s, KEM) for s in (22, 30, 38)])
         for k, z in enumerate(ngay):
@@ -360,7 +360,7 @@ class VideoCuaToi(MovingCameraScene):
         khach = [dat(nguoi(-1 if x > 1 else 1, "coc", say=True), x) for x in (-1.5, .0, 2.6, 3.8)]
         b = ban().shift([1.25, DAT, 0])
         c = coc().scale(.42).move_to([1.25, DAT + 1.5, 0])
-        ch = [chai().scale(.6).shift([x, DAT + 1.02, 0]) for x in (.2, 2.2)]
+        ch = [chai().scale(.6, about_point=ORIGIN).shift([x, DAT + 1.02, 0]) for x in (.2, 2.2)]
         self.canh(6, nen_nha(), cua_so_trong(1.2, 1.9), khung, cua_toi, canh_cua, *khach, b, c, *ch)
         self.dien(*[di(k, (0, 0), 1, 3, .1) for k in khach], den=self.luc(6, .28))
         davis = dat(nguoi(1, say=True), -5.1)
@@ -375,7 +375,7 @@ class VideoCuaToi(MovingCameraScene):
         hit = dat(nguoi(-1, si_quan=True), 5.7).scale(1.15, about_point=[5.7, DAT, 0])
         self.dien(FadeIn(hit), giay=.2)
         khung_hinh = self.camera.frame
-        self.dien(khung_hinh.animate.scale(.62).move_to([4.55, DAT + 1.05, 0]), giay=.45)
+        self.dien(khung_hinh.animate.scale(.62).move_to([2.7, DAT + 1.05, 0]), FadeOut(noi), giay=.45)
         self.den(self.luc(7, 1) + .25)
         self.dien(khung_hinh.animate.scale(1 / .62).move_to(ORIGIN), giay=.35)
         self.dien(*[rung(k, bien=.05) for k in (*khach, davis)], giay=.3)
@@ -401,6 +401,7 @@ class VideoCuaToi(MovingCameraScene):
         self.den(self.luc(9, .5))
         self.dien(di(dv, (6.5, 0), 1, 9, .1), FadeOut(lenh), den=max(self.luc(9, 1) + .2, self.renderer.time + .9))
         cua = VGroup(o(4.2, DAT + 1.45, 1.8, 2.9, GO), tron(4.9, DAT + 1.35, .08, VANG))
+        self.remove(dv)
         self.add(cua)
         self.den(self.luc(10, .3))
         z = VGroup(*[chu("z", s, KEM).move_to([5.5 + i * .3, .2 + i * .35, 0]) for i, s in enumerate((30, 40, 52))])
@@ -421,13 +422,13 @@ class VideoCuaToi(MovingCameraScene):
         self.dien(FadeIn(nghia, shift=DOWN * .2), giay=.35)
         self.den(self.luc(13, .05))
         b = bong("The 'com?", 30).move_to([-1.7, .75, 0])
-        self.dien(FadeIn(b, scale=.6), giay=.2)
+        self.dien(FadeIn(b, scale=.6), FadeOut(a), giay=.2)
         self.den(self.luc(13, .28))
         c = bong("The bom...?", 30).move_to([1.2, .75, 0])
         self.dien(FadeIn(c, scale=.6), giay=.2)
         self.den(self.luc(13, .5))
-        d = bong("THE BOMBARDIERS!", 42, 1, DO, KEM).move_to([4.1, 1.3, 0])
-        self.dien(FadeIn(d, scale=.4), giay=.2)
+        d = bong("THE BOMBARDIERS!", 42, 1, DO, KEM).move_to([3.8, 1.3, 0])
+        self.dien(FadeIn(d, scale=.4), FadeOut(b), FadeOut(c), giay=.2)
         self.dien(*[di(k, (0, 0), 1, 1, .35) for k in hoc], giay=.35)
         self.den(self.luc(13, .78))
         sung = dai_bac().scale(1.15).move_to([-.2, 2.75, 0])
@@ -453,11 +454,11 @@ class VideoCuaToi(MovingCameraScene):
         ghe = VGroup(o(0, 0, .7, .1, GO), o(-.3, .4, .1, .8, GO), o(-.28, -.3, .09, .6, GO), o(.28, -.3, .09, .6, GO))
         bb = ban().scale(.5)
         nem = []
-        for m, x, vx in ((ghe, -1.4, -3.2), (bb, 1.6, 2.6), (ghe.copy(), .4, 4.6)):
+        for m, x, vx in ((ghe, -1.2, -1.5), (bb, 1.5, 1.2), (ghe.copy(), 0, .5)):
             m.move_to([x, DAT + 2.2, 0])
             goc = m.copy()
             nem.append(UpdateFromAlphaFunc(m, lambda mm, a, goc=goc, vx=vx: mm.become(goc).rotate(-vx * a).shift(
-                [vx * a, 3.2 * a - 4.6 * a * a, 0]), rate_func=linear))
+                [vx * a, 3.2 * a - 5.0 * a * a, 0]), rate_func=linear))
             self.add(m)
         self.dien(*nem, giay=.75)
         self.den(self.luc(16, .62))
@@ -465,12 +466,14 @@ class VideoCuaToi(MovingCameraScene):
         lan.move_to([0, DAT + 4.4, 0])
         goc = lan.copy()
         self.add(lan)
-        self.dien(UpdateFromAlphaFunc(lan, lambda mm, a: mm.become(goc).rotate(.5 * a).shift([.3 * a, -4.1 * a * a, 0])),
+        self.dien(UpdateFromAlphaFunc(lan, lambda mm, a: mm.become(goc).rotate(.5 * a).shift([.3 * a, -3.0 * a * a, 0])),
                   giay=.6, rate_func=linear)
         self.vo(kinh[13:20], [rung(nha, bien=.12)], .6)
 
     def khong_ai_den(self):
-        duong = hinh("#b9c4d1", (-1.6, DAT), (1.6, DAT), (.35, DAT + 1.55), (.1, DAT + 1.55))
+        s = np.linspace(0, 1, 40)  # con đường trống uốn lượn về phía chân trời
+        tam, rong, y = .9 * np.sin(s * 5) + s * 1.6, 1.3 * (1 - s) ** 1.4 + .05, DAT + 1.5 * s ** .8
+        duong = hinh("#aab6c5", *zip(tam - rong, y), *zip((tam + rong)[::-1], y[::-1]))
         doi = hinh(TUYET, (-7.2, DAT), (-7.2, DAT + 1.4), (-2, DAT + 1.65), (3, DAT + 1.5), (7.2, DAT + 1.9), (7.2, DAT))
         bien = VGroup(o(-3.6, DAT + .9, .16, 1.8, GO_TOI), o(-3.6, DAT + 1.75, 2.5, .75, GO),
                       chu("ARTILLERY", 26, KEM, rong=2.2).move_to([-3.6, DAT + 1.75, 0]), o(-3.6, DAT + 2.17, 2.5, .12, TUYET, .05))
@@ -513,7 +516,7 @@ class VideoCuaToi(MovingCameraScene):
         cua = VGroup(o(x1 + .1, DAT + 1.0, .3, 2.0, "#14100e"), o(x1 + .1, giua + 1.05, .3, 2.0, "#14100e"))
         nam = VGroup(tieu_de("1840s", 66, VANG), chu("NEW BARRACKS", 30)).arrange(DOWN, buff=.12).move_to([4.9, 2.75, 0])
         h = dat(nguoi(1), -3.4).scale(.85, about_point=[-3.4, DAT, 0])
-        self.canh(20, nen_dem(), nha, cua, thang, h, tuyet=True)
+        self.canh(20, nen_dem(), self.tuyet_roi(), nha, cua, thang, h)
         self.dien(FadeIn(nam, shift=DOWN * .2), giay=.4)
         self.den(self.luc(20, .42))
         tong = max(1.8, self.luc(20, 1) + .2 - self.renderer.time)
@@ -539,10 +542,13 @@ class VideoCuaToi(MovingCameraScene):
         self.dien(FadeIn(nam), giay=.5)
         self.den(self.luc(22, .45))
         self.dien(*[FadeIn(m, shift=UP * .4) for m in ra], giay=.5)
-        self.den(self.luc(23, .55))
+        self.den(self.luc(22, .75))
+        self.dien(*[di(m, (0, 0), 1, 2, .18) for m in ra], giay=.5)
+        self.den(self.luc(23, .5))
         vao = linh(-1)  # tất cả quay mặt vào chính doanh trại của mình
         self.remove(*ra)
         self.add(*vao)
+        self.dien(*[di(m, (.35 if x < 0 else -.35, 0), 1, 2, .3) for m, x in zip(vao, xs)], giay=.45)
         self.den(self.luc(23, 1) + .2)
         self.vo(nha.cua, [rung(nha, bien=.1)], .8)
         het = VGroup(o(0, 0, 14.6, 8.4, "#070c16"), tieu_de("THE EGGNOG RIOT", 76, KEM).move_to([0, .6, 0]),

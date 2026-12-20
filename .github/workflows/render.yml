@@ -28,7 +28,7 @@ jobs:
       - name: Ghep tieng va phu de
         run: |
           ffmpeg -y -i media/videos/video/1080p30/VideoCuaToi.mp4 -i giong.wav \
-            -vf "subtitles=eggnog_riot.srt:force_style='FontName=Noto Sans,FontSize=14,Bold=1,Outline=1,Shadow=0,MarginV=12'" \
+            -vf "subtitles=eggnog_riot.srt:force_style='FontName=Noto Sans,FontSize=16,Bold=1,Outline=1,Shadow=0,MarginV=12'" \
             -af loudnorm=I=-16:TP=-1.5 -ar 48000 \
             -c:v libx264 -crf 19 -preset medium -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart \
             eggnog_riot.mp4
