@@ -11,12 +11,27 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: "3.13"
-      - run: |
+      - name: Cai cong cu
+        run: |
           sudo apt-get update
           sudo apt-get install -y build-essential python3-dev pkg-config libcairo2-dev libpango1.0-dev ffmpeg fonts-noto-core
-          pip install manim
-      - run: manim -qm video.py VideoCuaToi
+          pip install manim piper-tts
+      - name: Tao giong doc va phu de
+        run: |
+          python -m piper.download_voices en_US-norman-medium
+          python giong_doc.py en_US-norman-medium.onnx
+      - name: Dung hinh
+        run: manim -qh --fps 30 --disable_caching video.py VideoCuaToi
+      - name: Ghep tieng va phu de
+        run: |
+          ffmpeg -y -i media/videos/video/1080p30/VideoCuaToi.mp4 -i giong.wav \
+            -vf "subtitles=eggnog_riot.srt:force_style='FontName=Noto Sans,FontSize=14,Bold=1,Outline=1,Shadow=0,MarginV=12'" \
+            -af loudnorm=I=-16:TP=-1.5 -ar 48000 \
+            -c:v libx264 -crf 19 -preset medium -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart \
+            eggnog_riot.mp4
       - uses: actions/upload-artifact@v7
         with:
           name: video
-          path: media/videos/video/720p30/VideoCuaToi.mp4
+          path: |
+            eggnog_riot.mp4
+            eggnog_riot.srt

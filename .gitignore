@@ -1,0 +1,6 @@
+media/
+__pycache__/
+*.wav
+*.onnx*
+thoi_gian.json
+eggnog_riot.*
