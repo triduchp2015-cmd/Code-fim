@@ -4,8 +4,8 @@ let TEXT = {};
 function setText(t) { TEXT = t; }
 function caption(c, tx) {
   c.font = '600 46px "Noto Sans", "Noto Sans Display", "DejaVu Sans", sans-serif'; c.textAlign = 'center'; c.textBaseline = 'alphabetic';
-  const ws = tx.split(' '), L = ['']; const total = c.measureText(tx).width, max = total > 1500 ? Math.max(total / Math.ceil(total / 1500) * 1.1, 600) : 1600;
-  for (const w of ws) { const q = (L[L.length - 1] + ' ' + w).trim(); if (c.measureText(q).width > max) L.push(w); else L[L.length - 1] = q; }
+  const ws = tx.split(' '), total = c.measureText(tx).width, want = Math.ceil(total / 1500); let L, max = total / want;
+  do { L = ['']; for (const w of ws) { const q = (L[L.length - 1] + ' ' + w).trim(); if (c.measureText(q).width > max) L.push(w); else L[L.length - 1] = q; } max += 20; } while (L.length > want); // even lines, no stray last word
   L.forEach((l, i) => { const y = 1010 - (L.length - 1 - i) * 60; c.lineJoin = 'round'; c.strokeStyle = 'rgba(0,0,0,.85)'; c.lineWidth = 9; c.strokeText(l, W / 2, y); c.fillStyle = '#fff'; c.fillText(l, W / 2, y); });
 }
 function drawFrame(n, t) {
