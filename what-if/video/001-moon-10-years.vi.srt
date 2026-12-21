@@ -1,143 +1,143 @@
 1
-00:00:00,150 --> 00:00:04,030
+00:00:00,150 --> 00:00:04,268
 Hãy tưởng tượng bạn chuyển lên Mặt Trăng. Không phải một tuần, mà là tròn mười năm.
 
 2
-00:00:04,939 --> 00:00:08,880
+00:00:04,956 --> 00:00:09,145
 Cơ thể bạn được tạo ra cho Trái Đất, và ở trên đó gần như mọi thứ đều bắt đầu thay đổi.
 
 3
-00:00:09,789 --> 00:00:11,558
+00:00:09,833 --> 00:00:11,713
 Vậy mười năm trên Mặt Trăng sẽ biến bạn thành thế nào?
 
 4
-00:00:13,016 --> 00:00:15,475
+00:00:12,950 --> 00:00:15,556
 Ngày thứ nhất. Bạn bước ra lớp bụi xám.
 
 5
-00:00:16,384 --> 00:00:20,980
+00:00:16,244 --> 00:00:21,132
 Bạn thấy mình nhẹ bẫng. Trọng lực Mặt Trăng chỉ bằng khoảng một phần sáu Trái Đất.
 
 6
-00:00:21,889 --> 00:00:25,015
+00:00:21,820 --> 00:00:25,142
 Nếu ở nhà bạn nặng bảy mươi ký, thì ở đây bạn chỉ thấy như mười hai ký.
 
 7
-00:00:26,383 --> 00:00:29,973
+00:00:26,283 --> 00:00:30,105
 Đi bộ thấy rất lạ, nên bạn nhảy cóc như các phi hành gia Apollo.
 
 8
-00:00:30,882 --> 00:00:34,084
+00:00:30,793 --> 00:00:34,188
 Chỉ nhún nhẹ là bạn bay lên, rồi từ từ đáp xuống như quay chậm.
 
 9
-00:00:35,449 --> 00:00:38,942
+00:00:35,316 --> 00:00:39,035
 Tuần thứ nhất. Bạn soi gương và suýt không nhận ra mình.
 
 10
-00:00:39,851 --> 00:00:43,627
+00:00:39,723 --> 00:00:43,738
 Trọng lực kéo dịch cơ thể xuống ít hơn, nên chúng dồn lên phần trên nhiều hơn.
 
 11
-00:00:44,536 --> 00:00:46,904
+00:00:44,426 --> 00:00:46,935
 Mặt bạn trông phù lên, còn chân thì trông gầy đi.
 
 12
-00:00:48,250 --> 00:00:53,415
+00:00:48,083 --> 00:00:53,568
 Rồi còn bụi. Nó không mềm như cát, mà sắc như những mảnh thủy tinh li ti.
 
 13
-00:00:54,324 --> 00:00:58,903
+00:00:54,256 --> 00:00:59,118
 Nó bám vào mọi thứ. Phi hành gia Apollo Harrison Schmitt kể nó làm ông bị như dị ứng phấn hoa.
 
 14
-00:01:00,250 --> 00:01:03,039
+00:01:00,250 --> 00:01:03,210
 Tháng thứ nhất. Bạn mới trải qua đúng một ngày trọn vẹn trên Mặt Trăng.
 
 15
-00:01:03,948 --> 00:01:07,744
+00:01:03,898 --> 00:01:07,930
 Mặt Trời ở trên trời khoảng hai tuần, rồi trời tối suốt hai tuần.
 
 16
-00:01:08,654 --> 00:01:14,599
+00:01:08,618 --> 00:01:14,939
 Ban ngày, mặt đất nóng hơn một trăm độ C. Ban đêm, nó xuống dưới âm một trăm ba mươi độ.
 
 17
-00:01:15,950 --> 00:01:19,014
+00:01:16,083 --> 00:01:19,336
 Vì vậy bạn sống dưới những lớp đất Mặt Trăng dày để được an toàn.
 
 18
-00:01:20,383 --> 00:01:24,971
+00:01:20,483 --> 00:01:24,646
 Tháng thứ sáu. Bạn ngước lên và thấy cả Trái Đất treo lơ lửng trên trời.
 
 19
-00:01:25,880 --> 00:01:30,208
+00:01:25,334 --> 00:01:29,938
 Nó không bao giờ mọc hay lặn. Nó cứ treo đó, từ từ đổi hình dạng.
 
 20
-00:01:31,683 --> 00:01:34,069
+00:01:31,183 --> 00:01:33,714
 Năm thứ nhất. Những thay đổi âm thầm đang dồn lại.
 
 21
-00:01:34,978 --> 00:01:40,465
+00:01:34,402 --> 00:01:40,221
 Cơ bắp làm việc ít hơn nên teo đi. Xương chịu ít sức nặng hơn nên mất khoáng chất.
 
 22
-00:01:41,374 --> 00:01:47,864
+00:01:40,909 --> 00:01:47,809
 Trên trạm vũ trụ, phi hành gia có thể mất khoảng một phần trăm xương hông mỗi tháng. Trên Mặt Trăng có lẽ ít hơn.
 
 23
-00:01:48,774 --> 00:01:51,453
+00:01:48,497 --> 00:01:51,346
 Vì vậy bạn tập thể dục khoảng hai tiếng mỗi ngày.
 
 24
-00:01:52,816 --> 00:01:57,024
+00:01:52,483 --> 00:01:56,952
 Phần thưởng kỳ lạ: bạn cao lên một chút, vì các đĩa đệm cột sống giãn ra.
 
 25
-00:01:57,933 --> 00:02:03,425
+00:01:57,640 --> 00:02:03,483
 Ngoài không gian, phi hành gia có thể cao thêm tới ba phần trăm. Ở đây, có lẽ một, hai phân.
 
 26
-00:02:04,783 --> 00:02:11,355
+00:02:04,616 --> 00:02:11,598
 Năm thứ năm. Mối nguy lớn nhất là thứ vô hình: bức xạ. Không có khí quyển dày hay từ trường để chặn nó.
 
 27
-00:02:12,264 --> 00:02:17,170
+00:02:12,286 --> 00:02:17,494
 Một tàu đổ bộ Trung Quốc đo được bức xạ trên bề mặt cao gấp khoảng hai trăm lần Trái Đất.
 
 28
-00:02:18,079 --> 00:02:20,794
+00:02:18,182 --> 00:02:21,060
 Vì vậy mỗi khi Mặt Trời nổi bão, bạn trốn vào hầm trú ẩn.
 
 29
-00:02:22,150 --> 00:02:28,005
+00:02:22,183 --> 00:02:28,411
 Gia đình bạn ở cách gần bốn trăm nghìn ki-lô-mét. Mỗi câu trả lời đến trễ gần ba giây.
 
 30
-00:02:28,914 --> 00:02:32,517
+00:02:29,099 --> 00:02:32,924
 Bạn nhớ mưa. Bạn nhớ gió. Bạn nhớ mùi cỏ.
 
 31
-00:02:33,983 --> 00:02:36,817
+00:02:34,150 --> 00:02:37,155
 Năm thứ mười. Nhiệm vụ kết thúc và bạn bay về nhà.
 
 32
-00:02:37,726 --> 00:02:41,303
+00:02:37,842 --> 00:02:41,644
 Trái Đất như đè bẹp bạn. Chân yếu và bạn mất thăng bằng.
 
 33
-00:02:42,212 --> 00:02:43,772
+00:02:42,332 --> 00:02:43,984
 Giống như đeo tạ nặng suốt cả ngày.
 
 34
-00:02:44,681 --> 00:02:47,651
+00:02:44,672 --> 00:02:47,821
 Sau nhiều tháng tập luyện, cuối cùng bạn mới đi lại bình thường.
 
 35
-00:02:49,016 --> 00:02:53,371
+00:02:48,950 --> 00:02:53,573
 Một số thay đổi sẽ mất đi. Số khác, như lượng xương đã mất, có thể không bao giờ hồi phục hoàn toàn.
 
 36
-00:02:54,280 --> 00:02:57,504
+00:02:54,261 --> 00:02:57,686
 Vậy bạn có dám sống mười năm trên Mặt Trăng không? Hãy cho mình biết ở phần bình luận nhé.
