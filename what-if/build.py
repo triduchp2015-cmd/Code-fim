@@ -163,7 +163,7 @@ def mix(tl, placed, out):
     def boing(d=.5): q = np.arange(int(d*SR))/SR; return np.sin(2*np.pi*np.cumsum(220+160*np.exp(-q*6))/SR)*np.exp(-q*6)*.6
     MAKE = {"whoosh": whoosh, "thud": thud, "chime": chime, "rumble": rumble, "clicks": clicks, "alarm": alarm, "boing": boing}
     for s in tl["scenes"]:
-        if s.get("chapter"): add(fx, s["t0"], whoosh(1.1), .45); add(fx, s["t0"]+.35, thud(.6), .35)
+        if s.get("chapter"): add(fx, s["t0"], whoosh(1.1), .16); add(fx, s["t0"]+.35, thud(.6), .18)
         for e in s.get("sfx", []):
             x = MAKE[e["type"]](e["len"]) if "len" in e else MAKE[e["type"]]()
             add(fx, (s["lines"][e["line"]]["t0"] if "line" in e else s["t0"])+e.get("at", 0), x, e.get("gain", .4))
@@ -171,7 +171,7 @@ def mix(tl, placed, out):
             t = s["t0"]+.85
             while t < s["t1"]-.3: add(fx, t, thud(.5), .22); add(fx, t, lp(noise(.4), 2500)*np.exp(-np.arange(int(.4*SR))/SR*9), .12); t += 1.6
     env = np.convolve(np.abs(voice).mean(1), np.ones(4800)/4800, "same"); duck = (1-.5*np.clip(env*10, 0, 1))[:, None]
-    y = voice+music*duck*1.1+fx*(1-.35*np.clip(env*10, 0, 1))[:, None]; y = np.tanh(y*1.1)
+    y = voice*1.15+music*duck*1.1+fx*.7*(1-.35*np.clip(env*10, 0, 1))[:, None]; y = np.tanh(y*1.1)
     fade = np.clip(tt/0.4, 0, 1)*np.clip((tl["dur"]-tt)/1.5, 0, 1); y *= fade[:, None]
     tmp = out.with_suffix(".raw.wav")
     with wave.open(str(tmp), "wb") as w: w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.clip(y, -1, 1)*32000).astype("<i2").tobytes())

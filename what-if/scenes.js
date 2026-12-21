@@ -115,7 +115,7 @@ year10(t,d,sc){let a=L(sc,1),b=L(sc,2),c3=L(sc,3);
  g.globalAlpha=seg(t,c3,c3+.4);meter(160,260,460,'RECOVERY',lerp(.1,.65,u),'#7df0a0');tag('MONTHS OF TRAINING',1340,260,42);g.globalAlpha=1},
 outro(t,d,sc){let q=g.createLinearGradient(0,0,0,1080);q.addColorStop(0,'#050a26');q.addColorStop(1,'#25306a');g.fillStyle=q;g.fillRect(0,0,1920,1080);space(t,'rgba(0,0,0,0)','rgba(0,0,0,0)',120);
  moonDisk(1480,300,120);g.beginPath();g.moveTo(0,860);g.quadraticCurveTo(900,760,1920,880);g.lineTo(1920,1080);g.lineTo(0,1080);g.closePath();ps('#1f4a3a',7);
- astro(820,842,1.2,t,{helmet:false,suit:'#4a7bd0',noPack:true,face:'smile',look:[1,-1]});
+ astro(560,842,1.2,t,{helmet:false,suit:'#4a7bd0',noPack:true,face:'smile',look:[1,-1]});
  if(t<L(sc,1)){let p=seg(t,.5,L(sc,1));g.globalAlpha=seg(t,.3,.7);meter(140,300,460,'MUSCLE',lerp(.8,1,ez(p)),'#ff7a8a','BACK');meter(140,470,460,'BONE',lerp(.86,.92,ez(p)),'#f4efe2','PARTLY');g.globalAlpha=1}
- else{let v=bk(seg(t,L(sc,1),L(sc,1)+.5));at(820,250,v,0,()=>{txt('WOULD YOU GO?',0,0,120,'#ffc94a','center',16)});if(t>L(sc,1)+.8){let w=bk(seg(t,L(sc,1)+.8,L(sc,1)+1.2));at(820,400,w,0,()=>{tag('YES',-150,0,60,'#7df0a0');tag('NO',150,0,60,'#ff7a8a')})}}}
+ else{let v=bk(seg(t,L(sc,1),L(sc,1)+.5));at(1000,250,v,0,()=>{txt('WOULD YOU GO?',0,0,120,'#ffc94a','center',16)});if(t>L(sc,1)+.8){let w=bk(seg(t,L(sc,1)+.8,L(sc,1)+1.2));at(1000,390,w,0,()=>{tag('YES',-150,0,60,'#7df0a0');tag('NO',150,0,60,'#ff7a8a')})}}}
 };
