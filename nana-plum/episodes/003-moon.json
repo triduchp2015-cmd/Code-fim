@@ -1,0 +1,31 @@
+{
+ "title": "Nana Plum vs The Moon",
+ "scenes": [
+  {"id":"m_hook","tail":0.2,"sfx":[{"type":"rumble","at":0,"gain":0.3}],"lines":[
+   {"who":"narrator","en":"The moon is falling on the Earth.","vi":"Mặt trăng đang rơi xuống Trái Đất."},
+   {"who":"narrator","en":"Nana Plum has one row left to knit.","vi":"Bà Plum còn đúng một hàng len nữa là đan xong."}]},
+  {"id":"m_panic","tail":0.3,"lines":[
+   {"who":"scientist","en":"It's the asteroid all over again!","vi":"Lại y như vụ tiểu hành tinh!"},
+   {"who":"nana","en":"Good. I know this pattern.","vi":"Tốt. Mẫu này bà thuộc rồi."}]},
+  {"id":"m_float","tail":0.4,"sfx":[{"type":"rumble","at":0.2,"gain":0.3},{"type":"boom","line":2,"at":0.35,"gain":0.6}],"lines":[
+   {"who":"narrator","en":"Its gravity lifts everything.","vi":"Lực hút của nó nhấc bổng mọi thứ."},
+   {"who":"scientist","en":"Help! I'm floating!","vi":"Cứu! Tôi đang bay lên!"},
+   {"who":"narrator","en":"The observatory drops right where she was.","vi":"Đài thiên văn rơi đúng chỗ bà vừa ngồi."},
+   {"who":"nana","en":"Ooh. I'm floating too.","vi":"Ồ. Bà cũng đang bay này."}]},
+  {"id":"m_up","tail":0.3,"sfx":[{"type":"rumble","at":0,"gain":0.2}],"lines":[
+   {"who":"narrator","en":"She floats all the way up. Chair and all.","vi":"Bà bay lên tận trời. Cả người lẫn ghế."},
+   {"who":"nana","en":"I can see my house. Again.","vi":"Lại thấy nhà mình rồi."}]},
+  {"id":"m_meet","tail":0.4,"sfx":[{"type":"roar","at":0,"gain":0.35}],"lines":[
+   {"who":"narrator","en":"The moon roars. It has a giant dent.","vi":"Mặt trăng gầm lên. Nó bị lõm một vết to tướng."},
+   {"who":"nana","en":"Oh, love. That asteroid made a hole.","vi":"Ôi cưng ơi. Tiểu hành tinh làm thủng một lỗ rồi."}]},
+  {"id":"m_darn","tail":0.5,"sfx":[{"type":"chime","line":1,"at":0,"gain":0.5}],"lines":[
+   {"who":"narrator","en":"Nana has darned a thousand socks.","vi":"Bà đã mạng cả nghìn chiếc tất."},
+   {"who":"narrator","en":"Eleven minutes later, the moon has a patch.","vi":"Mười một phút sau, mặt trăng có miếng vá."},
+   {"who":"scientist","en":"It's going back!","vi":"Nó quay về rồi!"},
+   {"who":"nana","en":"Of course. Nobody likes a draught.","vi":"Tất nhiên. Chẳng ai thích bị gió lùa."}]},
+  {"id":"m_loop","tail":0.5,"sfx":[{"type":"rumble","line":1,"at":0,"gain":0.3}],"lines":[
+   {"who":"narrator","en":"Then the sun sees the patch.","vi":"Rồi mặt trời nhìn thấy miếng vá."},
+   {"who":"narrator","en":"It wants one too.","vi":"Nó cũng muốn có một miếng."},
+   {"who":"nana","en":"Right. One more row.","vi":"Được rồi. Thêm một hàng nữa."}]}
+ ]
+}

@@ -99,6 +99,9 @@ def mix(tl, placed, out):
             if kind == "boom": x = boom()
             elif kind == "splash": x = spl()
             elif kind == "rumble": x = noise(1.9, 300)[:len(q)]*np.sin(np.pi*q/1.9)**.6*.6
+            elif kind == "chime":
+                x = np.zeros(int(1.2*SR))
+                for j, n in enumerate([0, 4, 7, 12]): p = pluck(523*2**(n/12), .8); k = int(j*.09*SR); x[k:k+len(p)] += p
             elif kind == "boing": x = np.sin(2*np.pi*np.cumsum(170+90*np.exp(-q*3)+60*np.sin(2*np.pi*11*q)*np.exp(-q*2))/SR)*np.exp(-q*3.2)
             else: x = np.convolve(((q*(70+9*np.sin(2*np.pi*23*q))) % 1-.5)+noise(1.9, 600)[:len(q)]*.15, np.ones(40)/40, "same")*np.sin(np.pi*q/1.9)**.5
             add(fx, (L[e["line"]]["t0"] if "line" in e else z)+e.get("at", 0), x, e.get("gain", .4))

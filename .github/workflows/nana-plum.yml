@@ -15,6 +15,8 @@ jobs:
         working-directory: nana-plum
     steps:
       - uses: actions/checkout@v6
+        with:
+          fetch-depth: 2
       - uses: actions/setup-python@v6
         with:
           python-version: "3.13"
@@ -24,7 +26,11 @@ jobs:
           pip install numpy playwright edge-tts piper-tts
       - name: Dung cac tap
         run: |
+          # chỉ dựng tập mới hoặc tập có thay đổi; sửa code vẽ thì dựng lại tất cả
+          code=$(git diff --name-only HEAD~1 HEAD -- render.html build.py '*.js' fonts | wc -l)
           for ep in episodes/*.json; do
+            n=$(basename "$ep" .json)
+            if [ "$code" = 0 ] && [ -f "video/$n-en.mp4" ] && git diff --quiet HEAD~1 HEAD -- "$ep"; then echo "$n: bo qua"; continue; fi
             if python build.py "$ep" --tts edge; then echo "$ep: giong edge" >> "$GITHUB_STEP_SUMMARY"
             else
               python -m piper.download_voices en_GB-alan-medium en_GB-cori-high en_GB-northern_english_male-medium en_US-joe-medium

@@ -108,3 +108,4 @@ window.init=async tl=>{TL=tl;await document.fonts.load('80px Cap','Ấ');await d
 window.frame=(T,q=.92)=>{let sc=TL.scenes.find(s=>T<s.t1)||TL.scenes.at(-1),m={};for(let w in TL.mouth)m[w]=TL.mouth[w][Math.floor(T*30)]||0;g.setTransform(1,0,0,1,0,0);g.globalAlpha=1;scenes[sc.id](T-sc.t0,sc.t1-sc.t0,m,sc);g.setTransform(1,0,0,1,0,0);g.globalAlpha=1;caption(T);return c.toDataURL('image/jpeg',q)};
 </script>
 <script src="scenes-002.js"></script>
+<script src="scenes-003.js"></script>

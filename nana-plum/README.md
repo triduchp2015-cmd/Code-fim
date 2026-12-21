@@ -26,14 +26,14 @@ Không có `--tts edge` thì dùng giọng máy flite (cần bản ffmpeg có fl
 
 ## Dựng ngay trên GitHub
 
-Mỗi lần sửa file trong thư mục này rồi đẩy lên, GitHub Actions (`Nana Plum`) tự dựng tất cả các tập bằng giọng tự nhiên và lưu mp4 vào `nana-plum/video/`. Nếu dịch vụ giọng edge-tts không phản hồi thì tự chuyển sang giọng Piper.
+Mỗi lần sửa file trong thư mục này rồi đẩy lên, GitHub Actions (`Nana Plum`) tự dựng các tập mới hoặc có thay đổi (sửa code vẽ thì dựng lại tất cả) bằng giọng tự nhiên và lưu mp4 vào `nana-plum/video/`. Nếu dịch vụ giọng edge-tts không phản hồi thì tự chuyển sang giọng Piper.
 
 Hình, chữ và khẩu hình tự khớp theo độ dài giọng đọc.
 
 ## Làm tập mới
 
-1. Chép `episodes/001-kraken.json`, sửa lời thoại (`en`, `vi`). Có thể thêm hiệu ứng `sfx`, xem tập 2.
-2. Mỗi `id` cảnh ứng với một hàm vẽ trong `scenes` (`render.html` cho tập 1, `scenes-002.js` cho tập 2). Bối cảnh mới thì phải viết thêm hàm vẽ; nhân vật (`nana`, `captain`, `kraken`, `scientist`, `asteroid`) dùng lại được.
+1. Chép `episodes/001-kraken.json`, sửa lời thoại (`en`, `vi`). Có thể thêm hiệu ứng `sfx` (boom, splash, rumble, boing, roar, chime), xem tập 2 và 3.
+2. Mỗi `id` cảnh ứng với một hàm vẽ trong `scenes` (`render.html` cho tập 1, `scenes-002.js` cho tập 2, `scenes-003.js` cho tập 3). Bối cảnh mới thì phải viết thêm hàm vẽ; nhân vật (`nana`, `captain`, `kraken`, `scientist`, `asteroid`) dùng lại được.
 3. Xem thử vài khung trước khi dựng: `python build.py episodes/002.json --stills 2,10,20`
 
 ## Bản quyền
