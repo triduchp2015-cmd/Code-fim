@@ -6,7 +6,7 @@
   python build.py ... --stills 5,20,60                           # chỉ xuất ảnh thử
 Độ dài video được canh đúng "target" (giây) trong file JSON.
 """
-import argparse, asyncio, base64, json, os, re, subprocess, sys, wave
+import argparse, asyncio, time, base64, json, os, re, subprocess, sys, wave
 from concurrent.futures import ThreadPoolExecutor, ProcessPoolExecutor
 from pathlib import Path
 import numpy as np
@@ -38,15 +38,26 @@ async def edge(text, voice, rate, out):
 
 def speak(i, text, a, tmp):
     """Trả về (đường dẫn file giọng, danh sách từ có mốc thời gian hoặc None)."""
-    if a.tts == "edge":
+    if a.tts == "edge":   # cả video dùng MỘT giọng; câu nào lỗi thì thử lại đúng giọng đó
         out = tmp/f"v{i:02d}.mp3"
-        for v in EDGE_VOICES:
-            try: return out, asyncio.run(edge(text, v, a.rate, out))
-            except Exception as e: print("edge lỗi", v, e, flush=True)
-        raise RuntimeError("edge-tts không chạy được")
+        for k in range(6):
+            try:
+                w = asyncio.run(edge(text, a.voice, a.rate, out))
+                if out.exists() and out.stat().st_size > 2000: return out, w
+            except Exception as e: print("edge lỗi, thử lại", a.voice, k+1, e, flush=True)
+            time.sleep(3+4*k)
+        raise RuntimeError("edge-tts không đọc được câu %d" % i)
     out = tmp/f"v{i:02d}.wav"
     if a.tts == "piper": run(sys.executable, "-m", "piper", "-m", PIPER_VOICE, "-f", out, "--", text); return out, None
     txt = tmp/f"v{i:02d}.txt"; txt.write_text(text); ff("-f", "lavfi", "-i", f"flite=textfile={os.path.relpath(txt)}:voice=rms", out); return out, None
+
+def pick_voice(a, tmp):
+    for v in EDGE_VOICES:
+        for k in range(3):
+            try:
+                asyncio.run(edge("Hello there.", v, a.rate, tmp/"thu.mp3")); print("giọng đọc:", v, flush=True); return v
+            except Exception as e: print("thử giọng lỗi", v, e, flush=True); time.sleep(4)
+    raise RuntimeError("edge-tts không có giọng nào chạy được")
 
 def caption_chunks(text, words, d, t0):
     """Cắt câu thành từng cụm ngắn để hiện phụ đề trên hình."""
@@ -79,7 +90,8 @@ def caption_chunks(text, words, d, t0):
 
 def timeline(ep, a, tmp):
     lines = [l for s in ep["scenes"] for l in s["lines"]]
-    with ThreadPoolExecutor(4) as ex: got = list(ex.map(lambda q: speak(q[0]+1, q[1]["en"], a, tmp), enumerate(lines)))
+    if a.tts == "edge": a.voice = pick_voice(a, tmp)
+    with ThreadPoolExecutor(2) as ex: got = list(ex.map(lambda q: speak(q[0]+1, q[1]["en"], a, tmp), enumerate(lines)))
     GAP, PRE = .28, .15
     voices = [load(p) for p, _ in got]
     speech = sum(len(x)/SR for x, _ in voices); fixed = len(lines)*GAP+len(ep["scenes"])*PRE+sum(s.get("tail", .3) for s in ep["scenes"])
@@ -189,7 +201,7 @@ def shoot(tl, jobs):
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("episode"); ap.add_argument("--tts", choices=["flite", "edge", "piper"], default="flite")
-    ap.add_argument("--rate", default="+0%"); ap.add_argument("--stills"); ap.add_argument("--jobs", type=int, default=max(2, (os.cpu_count() or 2))); a = ap.parse_args()
+    ap.add_argument("--rate", default="-6%"); ap.add_argument("--stills"); ap.add_argument("--jobs", type=int, default=max(2, (os.cpu_count() or 2))); a = ap.parse_args()
     ep = json.loads(Path(a.episode).read_text(encoding="utf-8")); name = Path(a.episode).stem; out = ROOT/"output"/name; tmp = out/"tmp"; tmp.mkdir(parents=True, exist_ok=True)
     tl, placed = timeline(ep, a, tmp); (out/"timeline.json").write_text(json.dumps(tl, ensure_ascii=False))
     print(f"Dài {tl['dur']:.2f}s", [(s["id"], round(s["t0"], 1)) for s in tl["scenes"]], flush=True)
