@@ -21,7 +21,7 @@ function captions(t){
  const c=TL.captions.find(c=>t>=c.t0&&t<c.t1);if(!c)return;
  g.font='58px Cap';let w=g.measureText(c.text).width;
  g.globalAlpha=.55;rr(960-w/2-34,968-50,w+68,86,22,'#060818',0);g.globalAlpha=1;
- txt(c.text,960,985,58,'#ffffff','center',0)}
+ txt(c.text,960,962,58,'#ffffff','center',0)}
 function frame(t){
  g.setTransform(1,0,0,1,0,0);g.clearRect(0,0,1920,1080);
  let i=TL.scenes.findIndex(s=>t>=s.t0&&t<s.t1);if(i<0)i=TL.scenes.length-1;const sc=TL.scenes[i],lt=t-sc.t0,d=sc.t1-sc.t0;

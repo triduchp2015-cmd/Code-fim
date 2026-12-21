@@ -264,7 +264,7 @@
     {
      "type": "rumble",
      "at": 0.2,
-     "gain": 0.45
+     "gain": 0.2
     },
     {
      "type": "thud",
