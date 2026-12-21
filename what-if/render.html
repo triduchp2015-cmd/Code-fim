@@ -1,0 +1,36 @@
+<!doctype html><meta charset=utf-8>
+<style>@font-face{font-family:Cap;src:url(fonts/FiraSans-Black.ttf)}body{margin:0;background:#000}</style>
+<canvas id=c width=1920 height=1080></canvas>
+<script src="draw.js"></script>
+<script src="scenes.js"></script>
+<script>
+let TL;
+function init(t){TL=t}
+function stageBar(stage,u){ // thanh mốc thời gian phía trên
+ const N=['DAY 1','WEEK 1','MONTH 1','MONTH 6','YEAR 1','YEAR 5','YEAR 10'],x0=560,x1=1360,y=58;
+ g.globalAlpha=.92;rr(x0-40,y-30,x1-x0+80,60,30,'rgba(10,14,40,.72)',0);
+ ln([[x0,y],[x1,y]],'#3b4377',8);let p=lerp(x0,x1,(stage+cl(u))/6);ln([[x0,y],[Math.min(x1,p),y]],'#ffc94a',8);
+ N.forEach((n,i)=>{let x=lerp(x0,x1,i/6),on=i<=stage;el(x,y,on?11:8,on?11:8,on?'#ffc94a':'#3b4377',0);
+  if(i==stage){txt(n,x,y+66,28,'#ffc94a','center',7)}});
+ g.globalAlpha=1}
+function chapterCard(name,u){ // chữ to khi sang mốc mới
+ if(u<0||u>1.7)return;let a=cl(u/.18)*cl((1.7-u)/.3),s=lerp(1.35,1,out(u/.3));
+ g.globalAlpha=a*.55;g.fillStyle='#070a1f';g.fillRect(0,0,1920,1080);g.globalAlpha=a;
+ at(960,520,s,0,()=>{txt(name,0,0,190,'#ffc94a','center',16);ln([[-260,70],[260,70]],'#ffffff',8)});g.globalAlpha=1}
+function captions(t){
+ const c=TL.captions.find(c=>t>=c.t0&&t<c.t1);if(!c)return;
+ g.font='58px Cap';let w=g.measureText(c.text).width;
+ g.globalAlpha=.55;rr(960-w/2-34,968-50,w+68,86,22,'#060818',0);g.globalAlpha=1;
+ txt(c.text,960,985,58,'#ffffff','center',0)}
+function frame(t){
+ g.setTransform(1,0,0,1,0,0);g.clearRect(0,0,1920,1080);
+ let i=TL.scenes.findIndex(s=>t>=s.t0&&t<s.t1);if(i<0)i=TL.scenes.length-1;const sc=TL.scenes[i],lt=t-sc.t0,d=sc.t1-sc.t0;
+ g.save();scenes[sc.id](lt,d,sc,t);g.restore();
+ if(sc.stage>=0){let nx=TL.scenes.slice(i+1).find(s=>s.stage!==sc.stage),st=TL.scenes.find(s=>s.stage===sc.stage).t0,en=nx?nx.t0:TL.dur;stageBar(sc.stage,(t-st)/(en-st))}
+ if(sc.chapter)chapterCard(sc.chapter,lt);
+ captions(t);
+ let e=Math.min(lt,d-lt);if(e<.16){g.globalAlpha=1-e/.16;g.fillStyle='#000';g.fillRect(0,0,1920,1080);g.globalAlpha=1}
+ if(t<.4){g.globalAlpha=1-t/.4;g.fillStyle='#000';g.fillRect(0,0,1920,1080);g.globalAlpha=1}
+ return c.toDataURL('image/jpeg',.9)}
+document.fonts.load('40px Cap').then(()=>{window.ready=true});
+</script>

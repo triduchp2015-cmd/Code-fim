@@ -1,0 +1,319 @@
+{
+ "title": "What If You Lived on the Moon for 10 Years?",
+ "target": 180,
+ "scenes": [
+  {
+   "id": "hook",
+   "stage": -1,
+   "tail": 0.4,
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 0.1,
+     "gain": 0.5
+    },
+    {
+     "type": "chime",
+     "line": 2,
+     "at": 0.2,
+     "gain": 0.35
+    }
+   ],
+   "lines": [
+    {
+     "en": "Imagine moving to the Moon. Not for a week. For ten whole years.",
+     "vi": "Hãy tưởng tượng bạn chuyển lên Mặt Trăng. Không phải một tuần, mà là tròn mười năm."
+    },
+    {
+     "en": "Your body was built for Earth, and up there almost everything starts to change.",
+     "vi": "Cơ thể bạn được tạo ra cho Trái Đất, và ở trên đó gần như mọi thứ đều bắt đầu thay đổi."
+    },
+    {
+     "en": "So what would ten years on the Moon do to you?",
+     "vi": "Vậy mười năm trên Mặt Trăng sẽ biến bạn thành thế nào?"
+    }
+   ]
+  },
+  {
+   "id": "day1",
+   "stage": 0,
+   "chapter": "DAY 1",
+   "tail": 0.3,
+   "sfx": [
+    {
+     "type": "thud",
+     "at": 1.2,
+     "gain": 0.5
+    }
+   ],
+   "lines": [
+    {
+     "en": "Day one. You step out onto the grey dust.",
+     "vi": "Ngày thứ nhất. Bạn bước ra lớp bụi xám."
+    },
+    {
+     "en": "You feel incredibly light. The Moon's gravity is only about one sixth of Earth's.",
+     "vi": "Bạn thấy mình nhẹ bẫng. Trọng lực Mặt Trăng chỉ bằng khoảng một phần sáu Trái Đất."
+    },
+    {
+     "en": "If you weigh seventy kilograms at home, here you feel like twelve.",
+     "vi": "Nếu ở nhà bạn nặng bảy mươi ký, thì ở đây bạn chỉ thấy như mười hai ký."
+    }
+   ]
+  },
+  {
+   "id": "hop",
+   "stage": 0,
+   "tail": 0.3,
+   "lines": [
+    {
+     "en": "Walking feels strange, so you hop like the Apollo astronauts did.",
+     "vi": "Đi bộ thấy rất lạ, nên bạn nhảy cóc như các phi hành gia Apollo."
+    },
+    {
+     "en": "One small jump sends you flying, and you drift down in slow motion.",
+     "vi": "Chỉ nhún nhẹ là bạn bay lên, rồi từ từ đáp xuống như quay chậm."
+    }
+   ]
+  },
+  {
+   "id": "week1",
+   "stage": 1,
+   "chapter": "WEEK 1",
+   "tail": 0.3,
+   "lines": [
+    {
+     "en": "Week one. You look in the mirror and barely recognise yourself.",
+     "vi": "Tuần thứ nhất. Bạn soi gương và suýt không nhận ra mình."
+    },
+    {
+     "en": "Less gravity pulls your body fluids down, so more of them stay up top.",
+     "vi": "Trọng lực kéo dịch cơ thể xuống ít hơn, nên chúng dồn lên phần trên nhiều hơn."
+    },
+    {
+     "en": "Your face looks puffy, and your legs look thinner.",
+     "vi": "Mặt bạn trông phù lên, còn chân thì trông gầy đi."
+    }
+   ]
+  },
+  {
+   "id": "dust",
+   "stage": 1,
+   "tail": 0.3,
+   "lines": [
+    {
+     "en": "Then there's the dust. It isn't soft like sand. It's sharp, like tiny bits of glass.",
+     "vi": "Rồi còn bụi. Nó không mềm như cát, mà sắc như những mảnh thủy tinh li ti."
+    },
+    {
+     "en": "It sticks to everything. Apollo astronaut Harrison Schmitt said it gave him hay fever.",
+     "vi": "Nó bám vào mọi thứ. Phi hành gia Apollo Harrison Schmitt kể nó làm ông bị như dị ứng phấn hoa."
+    }
+   ]
+  },
+  {
+   "id": "month1",
+   "stage": 2,
+   "chapter": "MONTH 1",
+   "tail": 0.3,
+   "lines": [
+    {
+     "en": "Month one. You've lived through just one full Moon day.",
+     "vi": "Tháng thứ nhất. Bạn mới trải qua đúng một ngày trọn vẹn trên Mặt Trăng."
+    },
+    {
+     "en": "The Sun stays up for about two weeks. Then it's dark for two weeks.",
+     "vi": "Mặt Trời ở trên trời khoảng hai tuần, rồi trời tối suốt hai tuần."
+    },
+    {
+     "en": "By day, the ground passes one hundred degrees Celsius. At night, it drops below minus one hundred thirty.",
+     "vi": "Ban ngày, mặt đất nóng hơn một trăm độ C. Ban đêm, nó xuống dưới âm một trăm ba mươi độ."
+    }
+   ]
+  },
+  {
+   "id": "base",
+   "stage": 2,
+   "tail": 0.3,
+   "lines": [
+    {
+     "en": "So you live under thick walls of moon soil, to stay safe.",
+     "vi": "Vì vậy bạn sống dưới những lớp đất Mặt Trăng dày để được an toàn."
+    }
+   ]
+  },
+  {
+   "id": "month6",
+   "stage": 3,
+   "chapter": "MONTH 6",
+   "tail": 0.4,
+   "lines": [
+    {
+     "en": "Month six. You look up and see the whole Earth, hanging in the sky.",
+     "vi": "Tháng thứ sáu. Bạn ngước lên và thấy cả Trái Đất treo lơ lửng trên trời."
+    },
+    {
+     "en": "It never rises or sets. It just hangs there, slowly changing shape.",
+     "vi": "Nó không bao giờ mọc hay lặn. Nó cứ treo đó, từ từ đổi hình dạng."
+    }
+   ]
+  },
+  {
+   "id": "year1",
+   "stage": 4,
+   "chapter": "YEAR 1",
+   "tail": 0.3,
+   "sfx": [
+    {
+     "type": "chime",
+     "line": 2,
+     "at": 0.3,
+     "gain": 0.2
+    }
+   ],
+   "lines": [
+    {
+     "en": "Year one. Quiet changes are adding up.",
+     "vi": "Năm thứ nhất. Những thay đổi âm thầm đang dồn lại."
+    },
+    {
+     "en": "Your muscles do less work, so they shrink. Your bones carry less weight, so they lose minerals.",
+     "vi": "Cơ bắp làm việc ít hơn nên teo đi. Xương chịu ít sức nặng hơn nên mất khoáng chất."
+    },
+    {
+     "en": "On the space station, astronauts can lose about one percent of their hip bone each month. On the Moon, probably less.",
+     "vi": "Trên trạm vũ trụ, phi hành gia có thể mất khoảng một phần trăm xương hông mỗi tháng. Trên Mặt Trăng có lẽ ít hơn."
+    },
+    {
+     "en": "So you exercise for about two hours, every day.",
+     "vi": "Vì vậy bạn tập thể dục khoảng hai tiếng mỗi ngày."
+    }
+   ]
+  },
+  {
+   "id": "taller",
+   "stage": 4,
+   "tail": 0.3,
+   "lines": [
+    {
+     "en": "Strange bonus: you get a little taller, because the discs in your spine spread out.",
+     "vi": "Phần thưởng kỳ lạ: bạn cao lên một chút, vì các đĩa đệm cột sống giãn ra."
+    },
+    {
+     "en": "In space, astronauts can grow up to three percent taller. Here, maybe a centimetre or two.",
+     "vi": "Ngoài không gian, phi hành gia có thể cao thêm tới ba phần trăm. Ở đây, có lẽ một, hai phân."
+    }
+   ]
+  },
+  {
+   "id": "year5",
+   "stage": 5,
+   "chapter": "YEAR 5",
+   "tail": 0.3,
+   "sfx": [
+    {
+     "type": "clicks",
+     "line": 1,
+     "at": 0,
+     "gain": 0.35,
+     "len": 6
+    },
+    {
+     "type": "alarm",
+     "line": 2,
+     "at": 0,
+     "gain": 0.25
+    }
+   ],
+   "lines": [
+    {
+     "en": "Year five. The biggest danger is invisible: radiation. There's no thick air or magnetic field to block it.",
+     "vi": "Năm thứ năm. Mối nguy lớn nhất là thứ vô hình: bức xạ. Không có khí quyển dày hay từ trường để chặn nó."
+    },
+    {
+     "en": "A Chinese lander measured surface radiation about two hundred times higher than on Earth.",
+     "vi": "Một tàu đổ bộ Trung Quốc đo được bức xạ trên bề mặt cao gấp khoảng hai trăm lần Trái Đất."
+    },
+    {
+     "en": "So when the Sun throws out a storm, you hide in a shelter.",
+     "vi": "Vì vậy mỗi khi Mặt Trời nổi bão, bạn trốn vào hầm trú ẩn."
+    }
+   ]
+  },
+  {
+   "id": "mind",
+   "stage": 5,
+   "tail": 0.4,
+   "lines": [
+    {
+     "en": "Your family is nearly four hundred thousand kilometres away. Every reply comes almost three seconds late.",
+     "vi": "Gia đình bạn ở cách gần bốn trăm nghìn ki-lô-mét. Mỗi câu trả lời đến trễ gần ba giây."
+    },
+    {
+     "en": "You miss rain. You miss wind. You miss the smell of grass.",
+     "vi": "Bạn nhớ mưa. Bạn nhớ gió. Bạn nhớ mùi cỏ."
+    }
+   ]
+  },
+  {
+   "id": "year10",
+   "stage": 6,
+   "chapter": "YEAR 10",
+   "tail": 0.3,
+   "sfx": [
+    {
+     "type": "rumble",
+     "at": 0.2,
+     "gain": 0.45
+    },
+    {
+     "type": "thud",
+     "line": 1,
+     "at": 0.1,
+     "gain": 0.6
+    }
+   ],
+   "lines": [
+    {
+     "en": "Year ten. Your mission ends, and you fly home.",
+     "vi": "Năm thứ mười. Nhiệm vụ kết thúc và bạn bay về nhà."
+    },
+    {
+     "en": "Earth feels crushing. Your legs are weak, and your balance is off.",
+     "vi": "Trái Đất như đè bẹp bạn. Chân yếu và bạn mất thăng bằng."
+    },
+    {
+     "en": "It's like wearing heavy weights all day.",
+     "vi": "Giống như đeo tạ nặng suốt cả ngày."
+    },
+    {
+     "en": "After months of training, you finally walk normally again.",
+     "vi": "Sau nhiều tháng tập luyện, cuối cùng bạn mới đi lại bình thường."
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "stage": 6,
+   "tail": 1.6,
+   "sfx": [
+    {
+     "type": "chime",
+     "line": 1,
+     "at": 0.1,
+     "gain": 0.35
+    }
+   ],
+   "lines": [
+    {
+     "en": "Some changes fade. Others, like lost bone, may never fully come back.",
+     "vi": "Một số thay đổi sẽ mất đi. Số khác, như lượng xương đã mất, có thể không bao giờ hồi phục hoàn toàn."
+    },
+    {
+     "en": "So, would you spend ten years on the Moon? Tell me in the comments.",
+     "vi": "Vậy bạn có dám sống mười năm trên Mặt Trăng không? Hãy cho mình biết ở phần bình luận nhé."
+    }
+   ]
+  }
+ ]
+}

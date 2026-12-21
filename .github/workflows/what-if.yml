@@ -1,0 +1,45 @@
+name: What If
+on:
+  push:
+    paths: ["what-if/**", "!what-if/video/**", "!what-if/README.md", ".github/workflows/what-if.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: what-if-${{ github.ref }}
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    defaults:
+      run:
+        working-directory: what-if
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          pip install -r requirements.txt
+      - name: Dung video
+        run: |
+          for ep in episodes/*.json; do
+            if python build.py "$ep" --tts edge; then echo "$ep: giong edge (tu nhien)" >> "$GITHUB_STEP_SUMMARY"
+            else
+              python -m piper.download_voices en_US-ryan-high
+              python build.py "$ep" --tts piper; echo "$ep: giong piper (du phong)" >> "$GITHUB_STEP_SUMMARY"
+            fi
+          done
+          ls -la video >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v7
+        with:
+          name: what-if-video
+          path: what-if/video/
+      - name: Luu video vao nhanh
+        run: |
+          find video -size +95M -name '*.mp4' -exec echo "Qua lon de luu vao kho, chi co trong Artifacts: {}" \; -exec rm {} \;
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add video && (git diff --cached --quiet || git commit -m "Video What If dung tu dong")
+          git push

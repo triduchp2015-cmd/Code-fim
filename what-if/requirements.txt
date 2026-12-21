@@ -1,0 +1,5 @@
+numpy
+scipy
+playwright
+edge-tts
+piper-tts
