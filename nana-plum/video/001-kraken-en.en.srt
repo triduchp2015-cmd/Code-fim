@@ -31,11 +31,11 @@ It misses by one inch.
 The captain fires the cannon. It bounces off her chair.
 
 9
-00:00:21,499 --> 00:00:22,831
+00:00:21,499 --> 00:00:22,835
 That was our only lifeboat!
 
 10
-00:00:23,031 --> 00:00:26,138
+00:00:23,035 --> 00:00:26,142
 Shh. Forty one. Forty two.
 
 11

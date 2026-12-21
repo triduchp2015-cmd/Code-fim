@@ -1,9 +1,9 @@
 1
-00:00:00,120 --> 00:00:01,621
+00:00:00,120 --> 00:00:01,619
 The moon is falling on the Earth.
 
 2
-00:00:01,821 --> 00:00:03,735
+00:00:01,819 --> 00:00:03,732
 Nana Plum has one row left to knit.
 
 3
@@ -55,21 +55,21 @@ Nana has darned a thousand socks.
 Eleven minutes later, the moon has a patch.
 
 15
-00:00:36,842 --> 00:00:37,638
+00:00:36,842 --> 00:00:37,636
 It's going back!
 
 16
-00:00:37,838 --> 00:00:41,027
+00:00:37,836 --> 00:00:41,025
 Of course. Nobody likes a draught.
 
 17
-00:00:41,853 --> 00:00:43,150
+00:00:41,853 --> 00:00:43,146
 Then the sun sees the patch.
 
 18
-00:00:43,350 --> 00:00:44,392
+00:00:43,346 --> 00:00:44,388
 It wants one too.
 
 19
-00:00:44,592 --> 00:00:47,090
+00:00:44,588 --> 00:00:47,086
 Right. One more row.
