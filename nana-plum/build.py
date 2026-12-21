@@ -53,9 +53,16 @@ def chunks(text):
 def timeline(ep, a, tmp):
     lines = [l for s in ep["scenes"] for l in s["lines"]]
     with ThreadPoolExecutor(4) as ex: voices = list(ex.map(lambda q: speak(q[0]+1, q[1], a, tmp), enumerate(lines)))
+    tl, placed = layout(ep, a, voices, 0)
+    if "target" in ep:  # kéo giãn khoảng nghỉ cuối mỗi cảnh cho khớp độ dài mong muốn (vd. 175 giây)
+        extra = max(-.25, min(3., (ep["target"]-tl["dur"])/len(ep["scenes"])))
+        tl, placed = layout(ep, a, voices, extra)
+    return tl, placed
+
+def layout(ep, a, voices, extra):
     T, k, tl, placed = 0.0, 0, {"scenes": [], "captions": [], "lines": []}, []
     for s in ep["scenes"]:
-        sc = {"id": s["id"], "t0": T, "lines": [], "sfx": s.get("sfx", [])}; T += .12
+        sc = {"id": s["id"], "t0": T, "lines": [], "sfx": s.get("sfx", []), "opt": s.get("opt", {})}; T += .12
         for l in s["lines"]:
             x = voices[k]; d = len(x)/SR; sc["lines"].append({"who": l["who"], "t0": T, "t1": T+d}); placed.append((T, l["who"], x))
             tl["lines"].append({"t0": T, "t1": T+d, "who": l["who"], "en": l["en"], "vi": l["vi"]})
@@ -63,7 +70,7 @@ def timeline(ep, a, tmp):
             for p, w in zip(parts, W):
                 e = u + d*w/sum(W); tl["captions"].append({"t0": u, "t1": e, "text": re.sub(r"[.,]$", "", p), "who": l["who"]}); u = e
             T += d+.2; k += 1
-        T = round((T+s.get("tail", .3))*FPS)/FPS; sc["t1"] = T; tl["scenes"].append(sc)
+        T = round((T+max(.1, s.get("tail", .3)+extra))*FPS)/FPS; sc["t1"] = T; tl["scenes"].append(sc)
     tl["dur"] = T; n = int(T*FPS)+1; tl["mouth"] = {}
     for who in ("nana", "captain", "scientist"):
         m = np.zeros(n)
@@ -102,6 +109,8 @@ def mix(tl, placed, out):
             elif kind == "chime":
                 x = np.zeros(int(1.2*SR))
                 for j, n in enumerate([0, 4, 7, 12]): p = pluck(523*2**(n/12), .8); k = int(j*.09*SR); x[k:k+len(p)] += p
+            elif kind == "whistle":
+                x = np.sin(2*np.pi*np.cumsum(900+400*np.sin(np.pi*q/1.9)+30*np.sin(2*np.pi*6*q))/SR)*np.sin(np.pi*q/1.9)**2*.5+noise(1.9, 2500)[:len(q)]*np.sin(np.pi*q/1.9)*.25
             elif kind == "boing": x = np.sin(2*np.pi*np.cumsum(170+90*np.exp(-q*3)+60*np.sin(2*np.pi*11*q)*np.exp(-q*2))/SR)*np.exp(-q*3.2)
             else: x = np.convolve(((q*(70+9*np.sin(2*np.pi*23*q))) % 1-.5)+noise(1.9, 600)[:len(q)]*.15, np.ones(40)/40, "same")*np.sin(np.pi*q/1.9)**.5
             add(fx, (L[e["line"]]["t0"] if "line" in e else z)+e.get("at", 0), x, e.get("gain", .4))

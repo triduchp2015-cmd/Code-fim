@@ -1,0 +1,81 @@
+{
+ "title": "Nana Plum vs The Moon (Full Story)",
+ "target": 175,
+ "scenes": [
+  {"id":"m_hook","tail":0.2,"sfx":[{"type":"rumble","at":0,"gain":0.3}],"lines":[
+   {"who":"narrator","en":"The moon is falling on the Earth.","vi":"Mặt trăng đang rơi xuống Trái Đất."},
+   {"who":"narrator","en":"Nana Plum has one row left to knit.","vi":"Bà Plum còn đúng một hàng len nữa là đan xong."}]},
+  {"id":"l_recap","tail":0.4,"sfx":[{"type":"boing","line":0,"at":0.3,"gain":0.45},{"type":"boom","line":1,"at":1.3,"gain":0.55}],"lines":[
+   {"who":"narrator","en":"Last time, she knitted a jumper for an asteroid.","vi":"Tập trước, bà đan áo len cho một tiểu hành tinh."},
+   {"who":"narrator","en":"He bounced off the Earth. Straight into the moon.","vi":"Nó nảy khỏi Trái Đất. Đâm thẳng vào mặt trăng."}]},
+  {"id":"m_panic","tail":0.3,"lines":[
+   {"who":"scientist","en":"It's the asteroid all over again!","vi":"Lại y như vụ tiểu hành tinh!"},
+   {"who":"nana","en":"Good. I know this pattern.","vi":"Tốt. Mẫu này bà thuộc rồi."}]},
+  {"id":"l_calc","tail":0.4,"lines":[
+   {"who":"scientist","en":"I've done the maths. It hits in three minutes.","vi":"Tôi tính rồi. Ba phút nữa nó đâm vào."},
+   {"who":"nana","en":"Three minutes? That's a whole sleeve.","vi":"Ba phút á? Đủ đan nguyên một ống tay."},
+   {"who":"scientist","en":"There won't be a sleeve! There won't be an Earth!","vi":"Sẽ chẳng còn ống tay nào! Chẳng còn Trái Đất nào!"},
+   {"who":"nana","en":"Then I'd better knit faster, dear.","vi":"Vậy bà phải đan nhanh hơn thôi, cưng."}]},
+  {"id":"l_wave","tail":0.5,"sfx":[{"type":"rumble","at":0,"gain":0.4},{"type":"splash","line":2,"at":0.2,"gain":0.5}],"lines":[
+   {"who":"narrator","en":"The oceans rise to meet the moon.","vi":"Đại dương dâng lên đón mặt trăng."},
+   {"who":"scientist","en":"Tidal wave! Run!","vi":"Sóng thần! Chạy mau!"},
+   {"who":"narrator","en":"The moon pulls the wave straight up. Right over her head.","vi":"Mặt trăng kéo con sóng dựng thẳng lên. Ngay trên đầu bà."},
+   {"who":"nana","en":"Ooh. Bit of drizzle.","vi":"Ồ. Mưa lâm râm."}]},
+  {"id":"m_float","tail":0.4,"sfx":[{"type":"rumble","at":0.2,"gain":0.3},{"type":"boom","line":2,"at":0.35,"gain":0.6}],"lines":[
+   {"who":"narrator","en":"Its gravity lifts everything.","vi":"Lực hút của nó nhấc bổng mọi thứ."},
+   {"who":"scientist","en":"Help! I'm floating!","vi":"Cứu! Tôi đang bay lên!"},
+   {"who":"narrator","en":"The observatory drops right where she was.","vi":"Đài thiên văn rơi đúng chỗ bà vừa ngồi."},
+   {"who":"nana","en":"Ooh. I'm floating too.","vi":"Ồ. Bà cũng đang bay này."}]},
+  {"id":"l_cow","tail":0.4,"sfx":[{"type":"boing","line":1,"at":0,"gain":0.3}],"lines":[
+   {"who":"narrator","en":"Everything floats. A cow.","vi":"Mọi thứ bay lên. Một con bò."},
+   {"who":"narrator","en":"A bus.","vi":"Một chiếc xe buýt."},
+   {"who":"scientist","en":"This is not in the textbook!","vi":"Sách giáo khoa đâu có dạy vụ này!"},
+   {"who":"nana","en":"Evening, Daisy.","vi":"Chào buổi tối, Daisy."}]},
+  {"id":"m_up","tail":0.3,"sfx":[{"type":"rumble","at":0,"gain":0.2}],"lines":[
+   {"who":"narrator","en":"She floats all the way up. Chair and all.","vi":"Bà bay lên tận trời. Cả người lẫn ghế."},
+   {"who":"nana","en":"I can see my house. Again.","vi":"Lại thấy nhà mình rồi."}]},
+  {"id":"l_sat","tail":0.4,"sfx":[{"type":"whistle","line":2,"at":-0.5,"gain":0.4}],"lines":[
+   {"who":"narrator","en":"A satellite spins straight at her.","vi":"Một vệ tinh xoay tít lao thẳng vào bà."},
+   {"who":"nana","en":"Oops. Dropped a stitch.","vi":"Ối. Tuột một mũi rồi."},
+   {"who":"narrator","en":"It misses by one inch.","vi":"Trượt đúng hai phân rưỡi."},
+   {"who":"scientist","en":"Ma'am! We are in space!","vi":"Bà ơi! Chúng ta đang ở ngoài vũ trụ đấy!"},
+   {"who":"nana","en":"Then button up, dear. It's nippy.","vi":"Thế thì cài cúc áo vào, cưng. Trời se lạnh."}]},
+  {"id":"m_meet","tail":0.4,"sfx":[{"type":"roar","at":0,"gain":0.35}],"lines":[
+   {"who":"narrator","en":"The moon roars. It has a giant dent.","vi":"Mặt trăng gầm lên. Nó bị lõm một vết to tướng."},
+   {"who":"nana","en":"Oh, love. That asteroid made a hole.","vi":"Ôi cưng ơi. Tiểu hành tinh làm thủng một lỗ rồi."}]},
+  {"id":"l_rocks","tail":0.4,"sfx":[{"type":"rumble","at":0,"gain":0.3}],"lines":[
+   {"who":"narrator","en":"The moon throws rocks at her.","vi":"Mặt trăng ném đá vào bà."},
+   {"who":"narrator","en":"She rocks forward. She rocks back. Every rock misses.","vi":"Bà bập bênh tới. Bà bập bênh lui. Viên nào cũng trượt."},
+   {"who":"scientist","en":"How?","vi":"Sao lại thế được?"},
+   {"who":"nana","en":"Sixty years in a rocking chair, love.","vi":"Sáu mươi năm ngồi ghế bập bênh đấy, cưng."}]},
+  {"id":"l_cry","tail":0.4,"sfx":[{"type":"whistle","line":2,"at":0.3,"gain":0.45}],"lines":[
+   {"who":"narrator","en":"Then the moon starts to cry.","vi":"Rồi mặt trăng bắt đầu khóc."},
+   {"who":"nana","en":"There, there. Show Nana where it hurts.","vi":"Nào nào. Chỉ bà xem đau chỗ nào."},
+   {"who":"narrator","en":"The wind whistles through the hole.","vi":"Gió rít qua lỗ thủng."},
+   {"who":"nana","en":"No wonder you're grumpy. You're freezing.","vi":"Bảo sao cáu kỉnh. Cháu lạnh cóng rồi."}]},
+  {"id":"l_yarn","tail":0.4,"sfx":[{"type":"chime","line":2,"at":0.4,"gain":0.4}],"lines":[
+   {"who":"narrator","en":"But the hole is huge. She needs more yarn.","vi":"Nhưng lỗ thủng quá to. Bà cần thêm len."},
+   {"who":"narrator","en":"The asteroid floats over. He looks very sorry.","vi":"Tiểu hành tinh bay tới. Trông nó hối lỗi lắm."},
+   {"who":"narrator","en":"He gives back his jumper.","vi":"Nó trả lại chiếc áo len."},
+   {"who":"nana","en":"That's very grown up of you, love.","vi":"Cháu ngoan và người lớn lắm."}]},
+  {"id":"l_montage","tail":0.4,"lines":[
+   {"who":"narrator","en":"Knit one. Purl one.","vi":"Mũi xuôi. Mũi ngược."},
+   {"who":"narrator","en":"The scientist falls asleep.","vi":"Nhà khoa học ngủ gật."},
+   {"who":"narrator","en":"The asteroid holds the yarn.","vi":"Tiểu hành tinh giữ cuộn len."},
+   {"who":"nana","en":"Nearly there. Chin up, love.","vi":"Sắp xong rồi. Ngẩng đầu lên nào."}]},
+  {"id":"m_darn","tail":0.5,"opt":{"p0":0.5},"sfx":[{"type":"chime","line":1,"at":0,"gain":0.5}],"lines":[
+   {"who":"narrator","en":"Nana has darned a thousand socks.","vi":"Bà đã mạng cả nghìn chiếc tất."},
+   {"who":"narrator","en":"Eleven minutes later, the moon has a patch.","vi":"Mười một phút sau, mặt trăng có miếng vá."},
+   {"who":"scientist","en":"It's going back!","vi":"Nó quay về rồi!"},
+   {"who":"nana","en":"Of course. Nobody likes a draught.","vi":"Tất nhiên. Chẳng ai thích bị gió lùa."}]},
+  {"id":"l_home","tail":0.4,"sfx":[{"type":"boom","line":1,"at":1.3,"gain":0.5}],"lines":[
+   {"who":"narrator","en":"The moon gives her a lift home on a moonbeam.","vi":"Mặt trăng đưa bà về nhà bằng một tia trăng."},
+   {"who":"narrator","en":"The scientist takes the quick way down.","vi":"Nhà khoa học thì về bằng đường tắt."},
+   {"who":"scientist","en":"I have so many questions!","vi":"Tôi có cả đống câu hỏi!"},
+   {"who":"nana","en":"Later, dear. I'm counting.","vi":"Để sau nhé cưng. Bà đang đếm mũi."}]},
+  {"id":"l_end","tail":0.6,"sfx":[{"type":"rumble","line":1,"at":0,"gain":0.3}],"lines":[
+   {"who":"narrator","en":"Then the sun sees the patch.","vi":"Rồi mặt trời nhìn thấy miếng vá."},
+   {"who":"narrator","en":"It wants one too.","vi":"Nó cũng muốn có một miếng."},
+   {"who":"nana","en":"Right. One more row.","vi":"Được rồi. Thêm một hàng nữa."}]}
+ ]
+}

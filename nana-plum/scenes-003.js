@@ -20,7 +20,7 @@ m_meet(t,d,m,sc){let w=t>L(sc,1)-.3,ro=w?0:ez(t/.35)*(t<L(sc,1)-.7?1:ez((L(sc,1)
  asteroid(150,330,.26,t,{wool:1,sad:1,lx:1,ly:.3});asteroid(600,600,1.15,t,{...MOON,mouth:ro*(.85+.1*S(t*30)),lx:-.7,ly:.8,sad:w});
  if(ro>.1)for(let i=0;i<9;i++){let v=(t*1.6+i/9)%1;g.globalAlpha=1-v;let a=.35+i*.3;ln([[600+C(a)*(300+v*300),720+S(a)*(180+v*260)],[600+C(a)*(370+v*300),720+S(a)*(230+v*260)]],'#fff',12);g.globalAlpha=1}
  nana(330,1290+S(t*2)*14,.98,t,{mouth:m.nana,lx:.8,ly:-1,r:-ro*.14,still:w})})},
-m_darn(t,d,m,sc){let L1=L(sc,1),L2=L(sc,2),p=ez((t-.3)/(L1-.2)),hap=t>L1-.1,u=ez((t-L2)/1.6);night(t,40);
+m_darn(t,d,m,sc){let L1=L(sc,1),L2=L(sc,2),p=lerp((sc.opt&&sc.opt.p0)||0,1,ez((t-.3)/(L1-.2))),hap=t>L1-.1,u=ez((t-L2)/1.6);night(t,40);
  let ms=lerp(1.15,.62,u),mx=lerp(600,640,u),my=lerp(600,380,u);asteroid(mx,my,ms,t,{...MOON,patch:p,happy:hap,ly:.8,lx:-.4});
  if(!hap)for(let k=0;k<2;k++)ln([[350+k*30,1110],[mx+205*ms-30+S(t*14+k*3)*30,my+175*ms+C(t*14+k*3)*20]],'#ff5d8f',7);
  at(170,lerp(700,520,u),1,PI+S(t)*.2,()=>scientist(0,240,.5,t,{mouth:m.scientist,arms:t>L2-.2}));
